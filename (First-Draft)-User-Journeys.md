@@ -54,7 +54,7 @@ Touchpoints:
 
 ## Auditing for WCAG conformance
 
-Who: An accessibility auditor wants to verify if something was built conform the standard
+Who: An **accessibility auditor** wants to verify if something was built conform the standard
 
 
 Touchpoints: 
