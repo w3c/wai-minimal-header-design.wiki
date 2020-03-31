@@ -1,1 +1,1 @@
-Welcome to the WAI/WCAG Technical Guidance redesign wiki!
+Welcome to the WAI/WCAG support documents redesign wiki!
