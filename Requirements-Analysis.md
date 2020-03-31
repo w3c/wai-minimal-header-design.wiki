@@ -82,7 +82,7 @@ _Mockup: related success criteria_
 
 <img width="1301" alt="" src="https://user-images.githubusercontent.com/178782/77252689-71750f00-6c4d-11ea-93ae-af489a474d1b.png">
 
-_Rough mockup: displaying content in three tabs, moving meta data to a sidebar and visually distinguish. “What are techniques?” links to a page that explain how these apply (currently the first section)._
+_Rough sketch (for illustration only): displaying content in three tabs, moving meta data to a sidebar and visually distinguish. “What are techniques?” links to a page that explain how these apply (currently the first section)._
 
 ### Component 2: Create WAI Knowledge Base (a portal of accessibility knowledge)
 
@@ -117,7 +117,7 @@ For example, selecting tag ‘icons’ and ‘designer’, returns: 4 Techniques
 
 <img width="1310" alt="" src="https://user-images.githubusercontent.com/178782/75780118-b8f53300-5d52-11ea-99f0-e5aea8c532e2.png">
 
-_Mockup: knowledge base with filters left and results right_
+_Rough sketch (for illustration only): knowledge base with filters left and results right_
 
 
 ### Component 3: remove outdated guidance
