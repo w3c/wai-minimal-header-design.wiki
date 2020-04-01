@@ -1,5 +1,23 @@
 W3C/WAI produces accessibility standards as well as *supplementary guidance* ([list](#resources)) for those standards. This goal of this project is to redesign WAI's supplementary guidance, by making it easier to discover, navigate and apply in web projects.
 
+## Goal
+
+W3C/WAI has a wealth of guidance on how to make the web accessible by applying our standards. But we could improve how it is exposed:
+
+* **findability**: content is in different places, like Techniques in `/WAI/WCAG21/Techniques`, Tutorials in `/WAI/Tutorials`, one has to know that and where they exist. One system that links out to these places could mitigate this.
+* **recognisability**: all types of guidance have different lay-outs, ideally it should be more obvious that they are part of one mission:  make the web accessible (and guide people who want/have to do that). A shared header and stylesheet (at least: typography, colors and grid) can help with that.
+* **indication of accuracy**: we have very new guidance, very old guidance, and a lot in between. Indicating accuracy or age of content should help. 
+* **indication of ready for production**: we have some technical guidance that explains how to use a technology, but leaves browser support / known browser bugs out of scope (see [aria-practices/issue-353#comment-368091861](https://github.com/w3c/aria-practices/issues/353#issuecomment-368091861), also the [aria-at](https://github.com/w3c/aria-at) project). Developers may implement patterns that won't work well (now). Not our fault, _clearer labeling_ and _compatibility info_ could avoid potential inaccessibility (maybe complemented with “Tell AT vendor about this bug” button)
+* **indication of requiredness**: a lot of our guidance is _a_ way to approach a problem, not the only way. Clear 
+
+The goal of this redesign project is to:
+
+* make guidance easy to **discover** (via the WAI site, QuickRef, search engines and third party sites)
+* make guidance easy to **understand** (once found)
+* make guidance easy to **apply** (once understood)
+	* includes: understand if it can/should be used today, is well-supported by assistive technologies
+
+
 ## Audience
 
 ### Use cases
@@ -20,22 +38,6 @@ It is for them to learn how to get the implementation details right (i.e. not in
 
 
 
-## Goal
-
-W3C/WAI has a wealth of guidance on how to make the web accessible by applying our standards. But we could improve how it is exposed:
-
-* **findability**: content is in different places, like Techniques in `/WAI/WCAG21/Techniques`, Tutorials in `/WAI/Tutorials`, one has to know that and where they exist. One system that links out to these places could mitigate this.
-* **recognisability**: all types of guidance have different lay-outs, ideally it should be more obvious that they are part of one mission:  make the web accessible (and guide people who want/have to do that). A shared header and stylesheet (at least: typography, colors and grid) can help with that.
-* **indication of accuracy**: we have very new guidance, very old guidance, and a lot in between. Indicating accuracy or age of content should help. 
-* **indication of ready for production**: we have some technical guidance that explains how to use a technology, but leaves browser support / known browser bugs out of scope (see [aria-practices/issue-353#comment-368091861](https://github.com/w3c/aria-practices/issues/353#issuecomment-368091861), also the [aria-at](https://github.com/w3c/aria-at) project). Developers may implement patterns that won't work well (now). Not our fault, _clearer labeling_ and _compatibility info_ could avoid potential inaccessibility (maybe complemented with “Tell AT vendor about this bug” button)
-* **indication of requiredness**: a lot of our guidance is _a_ way to approach a problem, not the only way. Clear 
-
-The goal of this redesign project is to:
-
-* make guidance easy to **discover** (via the WAI site, QuickRef, search engines and third party sites)
-* make guidance easy to **understand** (once found)
-* make guidance easy to **apply** (once understood)
-	* includes: understand if it can/should be used today, is well-supported by assistive technologies
 
 
 ## Scope
