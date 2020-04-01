@@ -1,4 +1,4 @@
-W3C/WAI produces accessibility standards as well as *supplementary guidance* ([list](#resources)) for those standards. This goal of this project is to redesign WAI's supplementary guidance, by making it easier to discover, navigate and apply in web projects.
+W3C/WAI produces accessibility standards as well as *Supporting Documents* ([list](#resources)) for those standards. This goal of this project is to redesign WAI's Supporting Documents, by making it easier to discover, navigate and apply in web projects.
 
 ## Goal
 
@@ -15,7 +15,7 @@ So, in summary, we want to:
 * make guidance easy to **discover** (via the WAI site, QuickRef, search engines and third party sites)
 * make guidance easy to **understand** (once found)
 * make guidance easy to **apply** (once understood)
-	* includes: understand if it can/should be used today, is well-supported by assistive technologies
+  * includes: understand if it can/should be used today, is well-supported by assistive technologies
 
 
 ## Audience
@@ -29,7 +29,7 @@ So, in summary, we want to:
 
 ### Target audience
 
-W3C/WAI's supplementary guidance is for two major groups: 
+W3C/WAI's Supporting Documents is for two major groups: 
 
 * Primary: People who want the web products they work on to conform to W3C/WAI's accessibility standards (including designers, developers, content creators, quality assurance testers). Could be accessibility champions, could be team members looking for minimum conformance.
 * Secondary: Educators and auditors
