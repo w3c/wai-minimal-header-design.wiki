@@ -29,7 +29,7 @@ So, in summary, we want to:
 
 ### Target audience
 
-W3C/WAI's Supporting Documents is for two major groups: 
+W3C/WAI's Supporting Documents are for two major groups: 
 
 * Primary: People who want the web products they work on to conform to W3C/WAI's accessibility standards (including designers, developers, content creators, quality assurance testers). Could be accessibility champions, could be team members looking for minimum conformance.
 * Secondary: Educators and auditors
