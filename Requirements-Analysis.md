@@ -67,9 +67,9 @@ The following is the level of priority for the redesign of the support documents
 
 Apply the redesign, improve the user interface, improve findability, and remove outdated guidance in these documents.
 
-### Priority 2 (the portal idea)
+### Priority 2
 
-Combing more difference pieces of guidance makes the “one portal” idea more useful, but also harder to execute.
+To make our accessibility information easier to find, we could expose most or all of it via one portal that is designed with user needs in mind. 
 
 #### Core set
 - Understanding
