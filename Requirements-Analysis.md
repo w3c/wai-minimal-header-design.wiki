@@ -1,9 +1,10 @@
+## Table of contents
+
 1. [Purpose](#purpose)
 2. [Background](#background)
 3. [Objectives](#objectives)
 4. [Audience](#audience)
 5. [Scope](#scope)
-6. [Approach](#approach)
 
 <a name="purpose"></a>
 
@@ -92,13 +93,4 @@ Combing more difference pieces of guidance makes the “one portal” idea more 
 Explicitly not included in this proposal are: 
 
 * improving the content of actual guidance
-
-<a name="Approach"></a>
-
-## Approach
-
-To achieve the goals and meet the purpose of this project, we will move relevant content into a user interface that is:
-
-* consistent with the most recent WAI website 
-* easy to navigate
 
