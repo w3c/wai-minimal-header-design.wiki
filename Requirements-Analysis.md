@@ -67,23 +67,23 @@ The following is the level of priority for the redesign of the support documents
 
 Apply the redesign, improve the user interface, improve findability, and remove outdated guidance in these documents.
 
-#### Priority 2 (the portal idea)
+### Priority 2 (the portal idea)
 
 Combing more difference pieces of guidance makes the “one portal” idea more useful, but also harder to execute.
 
-##### Core set
+#### Core set
 - Understanding
 - Techniques (including "Sufficient", "Advisory", and "Failure")
 
-##### Likely add-ons (have very similar approach to the above)
+#### Likely add-ons (have very similar approach to the above)
 - CoGa design principles
 - Low Vision practices
 - ACT Rules
 
-##### Possible add-ons (have a slightly different approach)
+#### Possible add-ons (have a slightly different approach)
 - ARIA Authoring Practices
 
-##### Maybe add-ons (have a completely different approach)
+#### Maybe add-ons (have a completely different approach)
 - WAI Tutorials (including AV Media)
 - Getting Started Tips
 - Easy Checks
