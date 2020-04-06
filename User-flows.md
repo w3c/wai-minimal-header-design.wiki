@@ -18,7 +18,7 @@ Hannah, user interface designer, works on early redesign for a new project for a
 
 ### 2 
 
-Sarah, senior developer and accessibility advocate, built a date picker that was audited for WCAG 2.1 conformance. She knows there is a sufficient technique that shows how she has done it, she wants to look up that technique. She has QuickRef bookmarked. In the QuickRef, she filters for Sufficient Techniques and selects “Controls”. She finds “1.3.1 Info and Relationships”. There is a lot of content, even Flash techniques. She returns to the filters and turns off Flash. She finds the Technique she wants ([Technique H44](https://www.w3.org/WAI/WCAG21/Techniques/html/H44.html)). She is very comfortable with it. But now she wants to send it to her colleague, but… 
+Sarah, senior developer and accessibility advocate, built a date picker that was audited for WCAG 2.1 conformance. She knows there is a sufficient technique that shows how she has done it, she wants to look up that technique. She has QuickRef bookmarked. In the QuickRef, she filters for Sufficient Techniques and selects “Controls”. She finds “1.3.1 Info and Relationships”. There is a lot of content, even Flash techniques. She returns to the filters and turns off Flash. She finds the Technique she wants ([Technique H44](https://www.w3.org/WAI/WCAG21/Techniques/html/H44.html)). She is very comfortable with it. Now she wants to send it to her colleague, but… 
 
 #### Issues she might have 
 
