@@ -22,7 +22,7 @@ Sarah, senior developer and accessibility advocate, she's built a date picker th
 
 #### Issues she might have 
 
-- Context: it's not very clear what this page belongs to
+- No context: it's not very clear what this page belongs to, or that it is part of the standard
 - Not clear that techniques aren't required
 - Not clear if it is advisory or not
 - “H44” is not in the `h1` for this page
