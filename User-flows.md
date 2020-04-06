@@ -6,7 +6,7 @@ Hannah, user interface designer, works on early redesign for a new project for a
 
 #### Issues she might have
 
-- No context: what am I looking at?
+- No context: what am I looking at? Is this a standard, what does 1.4.3 stand for? What's SC?
 - Intent is a very long text with scientific references and formulas
 - If I made it to the bottom of the page, there is related resources with contrast checkers
 - There is a lot of text under sufficient and failures, not sure what it means
