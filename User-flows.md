@@ -4,6 +4,13 @@
 
 Hannah, user interface designer, works on early redesign for a new project for a large bank. The requirements say the redesign has to meet accessibility standards, her supervisor told her to be aware of color contrast. She goes to her search engine and types “color contrast rules”. The first result is [Understanding 1.4.3](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html). 
 
+#### Issues she might have
+
+- No context: what am I looking at?
+- Intent is a very long text with scientific references and formulas
+- If I made it to the bottom of the page, there is related resources with contrast checkers
+- There is a lot of text under sufficient and failures, not sure what it means
+
 ## Where people can land on the WAI website
 
 - Understanding page (for WCAG 2.0, WCAG 2.1)
