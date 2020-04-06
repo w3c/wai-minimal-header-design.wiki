@@ -14,6 +14,7 @@ Hannah, user interface designer, works on early redesign for a new project for a
 #### What may have helped better
 
 - [color section in Easy Checks](https://www.w3.org/WAI/test-evaluate/preliminary/#contrast)
+- [WAI tip about color](https://www.w3.org/WAI/tips/designing/#provide-sufficient-contrast-between-foreground-and-background)
 
 ## Where people can land on the WAI website
 
