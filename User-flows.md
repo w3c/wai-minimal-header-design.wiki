@@ -16,6 +16,10 @@ Hannah, user interface designer, works on early redesign for a new project for a
 - [color section in Easy Checks](https://www.w3.org/WAI/test-evaluate/preliminary/#contrast)
 - [WAI tip about color](https://www.w3.org/WAI/tips/designing/#provide-sufficient-contrast-between-foreground-and-background)
 
+### 2 
+
+Sarah, senior developer and accessibility advocate, she's built a date picker that was audited for WCAG 2.1 conformance. She knows there is a sufficient technique that shows how she has done it, she wants to look up that technique.
+
 ## Where people can land on the WAI website
 
 - Understanding page (for WCAG 2.0, WCAG 2.1)
