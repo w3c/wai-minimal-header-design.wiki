@@ -11,6 +11,10 @@ Hannah, user interface designer, works on early redesign for a new project for a
 - If I made it to the bottom of the page, there is related resources with contrast checkers
 - There is a lot of text under sufficient and failures, not sure what it means
 
+#### What may have helped better
+
+- [color section in Easy Checks](https://www.w3.org/WAI/test-evaluate/preliminary/#contrast)
+
 ## Where people can land on the WAI website
 
 - Understanding page (for WCAG 2.0, WCAG 2.1)
