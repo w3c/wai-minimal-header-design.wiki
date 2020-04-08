@@ -81,11 +81,35 @@ For example, selecting tag ‘icons’ and ‘designer’, returns: 4 Techniques
 _Rough sketch (for illustration only): knowledge base with filters left and results right_
 
 
-### Component 3: remove outdated guidance
+### Component 3: outdated guidance
 
 We could remove guidance that is deemed outdated. Anecdotal evidence shows this guidance is easy to find on search engines and linked from all over the web. Keeping it up leads to confusion and potentially less accessible code.
 
-If removal is not feasible, we should add `noindex` instructions for search engines. 
+Examples: 
+
+* [H33: Supplementing link text with the title attribute](https://www.w3.org/WAI/WCAG21/Techniques/html/H33)
+* [H45: Using longdesc](https://www.w3.org/WAI/WCAG21/Techniques/#techniques)
+* [H70: Using frame elements to group blocks of repeated material](https://www.w3.org/WAI/WCAG21/Techniques/html/H70)
+
+#### Inside EOWG/WAI-Guide scope
+
+Items we could decide to include inside EOWG/WAI-Guide scope:
+
+* add reporting options to Techniques/Understanding pages, similar to the [“Help improve this page“ boxes](https://www.w3.org/WAI/fundamentals/#helpimprove) we have underneath WAI website pages, to provide a low barrier method for people to suggest improvements
+  * it links to our version control system (currently GitHub) so that people can do suggestions right in the code (with Pull Requests)
+  * it links to our issue management system (currently also GitHub), so that people can file issues
+  * it provides an email address so that people can email feedback
+* add `noindex` instructions for search engines to Techniques/Understanding pages that are not latest (at the time of writing, WCAG 2.1 is latest, so the proposal would be for documents related to WCAG 2.0 to get `noindex`)
+* design a warning
+
+#### Outside EOWG/WAI-Guide scope
+
+Improvements could include:
+
+* decide which Techniques/Understanding pages could be considered outdated
+* remove documents
+* rewrite documents
+
 
 <a name="scope"></a>
 
