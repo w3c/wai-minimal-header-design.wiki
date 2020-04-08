@@ -83,7 +83,7 @@ _Rough sketch (for illustration only): knowledge base with filters left and resu
 
 ### Component 3: outdated guidance
 
-We could remove guidance that is deemed outdated. Anecdotal evidence shows this guidance is easy to find on search engines and linked from all over the web. Keeping it up leads to confusion and potentially less accessible code.
+We could remove guidance that is deemed outdated. Anecdotal evidence shows this guidance is easy to find on search engines and linked from all over the web. Keeping it up leads to confusion and likely causes less accessible code to occur in the wild.
 
 Examples: 
 
