@@ -23,6 +23,7 @@ Antonio, user interface designer, works on early redesign for a new project for 
 - If I made it to the bottom of the page, there is related resources with contrast checkers
 - There is a lot of text under sufficient and failures, not sure what it means
 
+<!--
 #### How to improve
 
 In an ideal flow, Antonio would experience: 
@@ -30,7 +31,7 @@ In an ideal flow, Antonio would experience:
 - Clear context: it is obvious that this resource belongs to WCAG, a standard from WAI, that there are other techniques and other supporting documents. 
 - Organised better: the page is organised with clear priorities. The most important things look most important, the less important things move to the bottom. 
 - There are links to (existing) explanations for what things are on this page, so that people who are new to WCAG can find out more.
-
+-->
 
 #### Resources that may have helped better
 
