@@ -7,7 +7,7 @@ The following flows are examples of what some people may currently experience wh
 * **Role**: UI designer. He designs user interfaces and design systems.
 * **Accessibility experience level**: new to accessibility
 
-Antonio, user interface designer, works on early redesign for a new project for a large bank. The requirements say the redesign has to meet accessibility standards, her supervisor told him to be aware of color contrast. He is new to accessibility. He goes to his search engine and types “color contrast rules”. The first result is [Understanding 1.4.3](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html). 
+Antonio works on early redesign for a new project for a large bank. The requirements say the redesign has to meet accessibility standards, her supervisor told him to be aware of color contrast. He is new to accessibility. He goes to his search engine and types “color contrast rules”. The first result is [Understanding 1.4.3](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html). 
 
 #### Issues he might have
 
