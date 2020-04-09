@@ -1,6 +1,6 @@
 The following flows are examples of what some people may currently experience when interacting with WCAG Supporting Documents. They are separated out by experience level.
 
-## 1. Experts who know WCAG well
+## 1. Expert-level knowledge of WCAG
 
 ### 1.1 Use cases
 
