@@ -1,3 +1,6 @@
+
+**_STATUS:_ This is an incomplete, in-progress draft.**
+
 ## Table of contents
 
 1. [Purpose](#purpose)
