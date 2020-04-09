@@ -1,4 +1,4 @@
-The following flows are examples of what some people may currently experience when interacting with WCAG Supporting Documents. They are separated out by experience level: [expert](#expert), [medium](#medium) and [beginner](#new).
+The following flows are examples of what some people may currently experience when interacting with WCAG Supporting Documents. They are grouped by the experience level of each set of users: [expert](#expert), [medium](#medium) and [beginner](#new).
 
 <a name="expert"></a>
 ## 1. Expert-level knowledge of WCAG
