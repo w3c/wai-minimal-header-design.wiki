@@ -1,0 +1,121 @@
+The following flows are examples of what some people may currently experience when interacting with WCAG Supporting Documents. They are separated out by experience level.
+
+## 1. Experts who know WCAG well
+
+### 1.1 Use cases
+
+* _As a_ senior developer, _I want to_ help junior team members understand how we comply with WCAG
+* _As an_ accessibility auditor, _I want to_ verify that I have correctly determined the evaluation result for a given success criterion
+* _As an_ accessibility consultant, _I want to_ send resources about accessibility conformance problems to my client's product teams
+* _As an_ editor of ACT rules, _I want to_ find out how exactly a success criterion applies
+
+### 1.2 Scenarios 
+
+#### Sarah
+
+* **Role**: senior developer and accessibility advocate. She coaches junior and medior developers, influences larger architectural decisions and hosts internal workshops about accessibility awareness.
+* **Accessibility experience level**: expert
+
+Sarah built a date picker that was audited for WCAG 2.1 conformance. She knows there is a sufficient technique that shows how she has done it, she wants to look up that technique. She has QuickRef bookmarked. In the QuickRef, she filters for Sufficient Techniques and selects “Controls”. She finds “1.3.1 Info and Relationships”. There is a lot of content, even Flash techniques. She returns to the filters and turns off Flash. She finds the Technique she wants ([Technique H44](https://www.w3.org/WAI/WCAG21/Techniques/html/H44.html)). She is very comfortable with it. Now she wants to send it to her colleague, but… 
+
+Sarah's reactions when she looks at this Technique:
+
+- No context: it's not very clear what this page belongs to, or that it is part of the standard
+- Not clear that techniques aren't required
+- Not clear if it is advisory or not
+- “H44” is not in the `h1` for this page
+- “Important Information about Techniques” section is confusing
+
+<!-- 
+#### How to improve
+
+In an ideal flow, Sarah would find: 
+
+* Clear context: it is obvious that this resource belongs to WCAG, a standard from WAI, that there are other techniques and other supporting documents. 
+* Clarity on requiredness, consistently available across different Understanding and Techniques pages
+* Section with “Important Information about Techniques” exists at the bottom or on a separate page. 
+-->
+
+*** 
+
+## 2. Medium-level knowledge of WCAG
+
+### 2.1 Use cases
+
+* _As a_ QA engineer, _I want to_ verify if what I suspect is a problem is indeed a problem according to WCAG
+* _As a_ developer, _I want to_ make sure that the way I've implemented this criterion is sufficiently accessible according to WCAG
+
+### 2.2 Scenarios
+
+#### Alita
+
+* **Role**: QA engineer. When developers have finished building a new feature, she verifies it if works as it should and files bugs when it does.
+* **Accessibility experience level**: medior: she worked on projects that required it, and has some experience testing for it
+
+The team is due to ship the new internal hour reporting tool in two months. The first iteration is almost done. Alita, QA engineer, has a peak into the newly built account management page. When she tries it out with keyboard, she finds that half of the controls are not in the keyboard order. Surely, there must be a WCAG problem here. She uses a search engine to find a clear explanation of the issue. Via a blog post, she ends up on [Understanding Success Criterion 2.4.7: Focus Visible](https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html). From there, she sees [F78: Failure of Success Criterion 2.4.7 due to styling element outlines and borders in a way that removes or renders non-visible the visual focus indicator](https://www.w3.org/WAI/WCAG21/Techniques/failures/F78).
+
+Issues Alita might have:
+
+- Applicability: it is unclear what this page is part of and whether it is normative. There is a heading “Applicability”, but it does not explain how this technique should be applied (editor's note: it explains which SCs it applies to, but this was not clear to Alita).
+- Test unclear: she's not sure what it means to “set focus to all focusable elements”, wasn't this about tabbing with the keyboard? 
+
+<!--
+#### How to improve
+
+- No context: it's not very clear what this page belongs to, or that it is part of the standard
+- Provide a clear link that explains what a Technique of the Failure type entails
+- Improve the content (_outside scope of this project_)
+-->
+
+*** 
+
+## 3. New to WCAG
+
+### 2.1 Use cases
+
+* _As a_ developer, _I want to_ find out how to write accessible code
+* _As a_ designer, _I want to_ find out how to consider accessibility when I design products
+* _As a_ quality assurance engineer, _I want to_ make sure I test products for accessibility problems
+* _As a_ content designer, _I want to_ find out what to take into account if I want my content to be accessible
+
+### 2.2 Scenarios
+
+#### Antonio
+
+* **Role**: UI designer. He designs user interfaces and design systems.
+* **Accessibility experience level**: new to accessibility
+
+Antonio is working on an early redesign for a new project for a large bank. The requirements say the redesign has to meet accessibility standards, and his supervisor told him to be aware of color contrast. He is new to accessibility. He goes to his search engine and types “color contrast rules”. The first result is [Understanding 1.4.3](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html). 
+
+Antonio's reaction as he looks at the Understanding document:
+
+* What am I looking at? Is this a standard? What does 1.4.3 stand for? What's “SC”?
+* OK, the info in the gray box (success criterion text) is what I was looking for. It's a little complex, I'm not sure how to apply this to my work.
+* The “Intent of this Success Criterion” section is a very long text with scientific references and formulas. This is a turn off.
+* _(If he made it to the bottom of the page, without giving up)_ Ah these “Related Resources” look like they might be useful, but there are a lot of them. How do I know which to use? - Under “Techniques and Failures for Success Criterion 1.4.3 - Contrast (Minimum)”, it looks like this is helpful. There’s a lot to read through, and I guess I’ll take the time to since I think it will give me the information that I need…
+
+
+<!--
+#### How to improve
+
+In an ideal flow, Antonio would experience: 
+
+- Clear context: it is obvious that this resource belongs to WCAG, a standard from WAI, that there are other techniques and other supporting documents. 
+- Organised better: the page is organised with clear priorities. The most important things look most important, the less important things move to the bottom. 
+- There are links to (existing) explanations for what things are on this page, so that people who are new to WCAG can find out more.
+-->
+
+Note that other existing WAI resources would be better for this scenario (and probably for most novice use cases):
+
+- [Easy Checks, Contrast ratio ("color contrast") section](https://www.w3.org/WAI/test-evaluate/preliminary/#contrast)
+- [Tips for Getting Started Designing for Web Accessibility, Provide sufficient contrast between foreground and background](https://www.w3.org/WAI/tips/designing/#provide-sufficient-contrast-between-foreground-and-background)
+
+*** 
+
+## Appendix: Where people can land on the WAI website
+
+* Understanding page (for WCAG 2.0, WCAG 2.1)
+* Technique page (for WCAG 2.0, WCAG 2.1)
+* WCAG TR document
+* Tutorial
+* Perspectives video 
