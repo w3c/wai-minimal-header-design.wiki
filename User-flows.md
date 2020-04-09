@@ -57,14 +57,15 @@ Sarah, senior developer and accessibility advocate, built a date picker that was
 - “H44” is not in the `h1` for this page
 - “Important Information about Techniques” section is confusing
 
+<!-- 
 #### How to improve
 
 In an ideal flow, Sarah would find: 
 
 - Clear context: it is obvious that this resource belongs to WCAG, a standard from WAI, that there are other techniques and other supporting documents. 
 - Clarity on requiredness, consistently available across different Understanding and Techniques pages
-- Section with “Important Infomration about Techniques” exists at the bottom or on a separate page. 
-
+- Section with “Important Information about Techniques” exists at the bottom or on a separate page. 
+-->
 
 *** 
 
@@ -79,13 +80,13 @@ The team is due to ship the new internal hour reporting tool in two months. The 
 
 - Applicability: it is unclear what this page is part of and whether it is normative. There is a heading “Applicability”, but it does not explain how this technique should be applied (editor's note: it explains which SCs it applies to, but this was not clear to Alita).
 - Test unclear: she's not sure what it means to “set focus to all focusable elements”, wasn't this about tabbing with the keyboard? 
-
+<!--
 #### How to improve
 
 - No context: it's not very clear what this page belongs to, or that it is part of the standard
 - Provide a clear link that explains what a Technique of the Failure type entails
 - Improve the content (_outside scope of this project_)
-
+-->
 ***
 
 
