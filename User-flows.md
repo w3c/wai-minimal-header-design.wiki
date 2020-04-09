@@ -1,10 +1,3 @@
-## Summary
-
-Problems most users encounter:
-
-* hard to understand the context of Techniques/Undestanding pages
-* lack of organisation of Techniques/Undestanding pages
-
 ## Current flows
 
 The following flows are examples of what some people may currently experience when interacting with WCAG Supporting Documents.
