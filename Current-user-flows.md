@@ -16,11 +16,11 @@ The following flows are examples of what some people may currently experience wh
 * **Role**: senior developer and accessibility advocate. She coaches junior and medior developers, influences larger architectural decisions and hosts internal workshops about accessibility awareness.
 * **Accessibility experience level**: expert
 
-Sarah built a date picker that was audited for WCAG 2.1 conformance. She knows there is a sufficient technique that shows how she has done it, she wants to look up that technique. She has QuickRef bookmarked. In the QuickRef, she filters for Sufficient Techniques and selects “Controls”. She finds “1.3.1 Info and Relationships”. There is a lot of content, even Flash techniques. She returns to the filters and turns off Flash. She finds the Technique she wants ([Technique H44](https://www.w3.org/WAI/WCAG21/Techniques/html/H44.html)). She is very comfortable with it. Now she wants to send it to her colleague, but… 
+Sarah's team built a date picker that will be audited for WCAG 2.1 conformance. At the team meeting, there were some worries about whether the date picker would pass the audit. She knows there is a sufficient technique that shows how they have done it, she wants to look up that technique. She has QuickRef bookmarked. In the QuickRef, she filters for Sufficient Techniques and selects “Controls”. She finds “1.3.1 Info and Relationships”. There is a lot of content, even Flash techniques. She returns to the filters and turns off Flash. She finds the Technique she wants ([Technique H44](https://www.w3.org/WAI/WCAG21/Techniques/html/H44.html)). She is very comfortable with it. Now she wants to send it to her colleague, but… 
 
 Sarah's reactions when she looks at this Technique:
 
-- This page does not make it very clear what this page belongs to, or that it is part of the standard. Will this make sense to my team mate?
+- This page does not make it very clear what it page belongs to. I know this is what they call a “WCAG supporting document”, but it doesn't say it is part of the standard. Will this make enough sense to my colleague?
 - I know these techniques are not required, but it does not indicate that on this page. 
 - From the URL I can see it is technique “H44”, but that does not appear in the `h1` for this page, that's odd.
 - Let's see, which parts of this page should my colleague read? It starts with “Important Information about Techniques”, I should probably tell him to skip that section.
