@@ -20,11 +20,10 @@ Sarah built a date picker that was audited for WCAG 2.1 conformance. She knows t
 
 Sarah's reactions when she looks at this Technique:
 
-- No context: it's not very clear what this page belongs to, or that it is part of the standard
-- Not clear that techniques aren't required
-- Not clear if it is advisory or not
-- “H44” is not in the `h1` for this page
-- “Important Information about Techniques” section is confusing
+- This page does not make it very clear what this page belongs to, or that it is part of the standard. Will this make sense to my team mate?
+- I know these techniques are not required, but it does not indicate that on this page. 
+- From the URL I can see it is technique “H44”, but that does not appear in the `h1` for this page, that's odd.
+- Let's see, which parts of this page should my colleague read? It starts with “Important Information about Techniques”, I should probably tell him to skip that section.
 
 <!-- 
 #### How to improve
@@ -54,10 +53,10 @@ In an ideal flow, Sarah would find:
 
 The team is due to ship the new internal hour reporting tool in two months. The first iteration is almost done. Alita, QA engineer, has a peak into the newly built account management page. When she tries it out with keyboard, she finds that half of the controls are not in the keyboard order. Surely, there must be a WCAG problem here. She uses a search engine to find a clear explanation of the issue. Via a blog post, she ends up on [Understanding Success Criterion 2.4.7: Focus Visible](https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html). From there, she sees [F78: Failure of Success Criterion 2.4.7 due to styling element outlines and borders in a way that removes or renders non-visible the visual focus indicator](https://www.w3.org/WAI/WCAG21/Techniques/failures/F78).
 
-Issues Alita might have:
+Alita's response when she looks at this Failure Technique:
 
-- Applicability: it is unclear what this page is part of and whether it is normative. There is a heading “Applicability”, but it does not explain how this technique should be applied (editor's note: it explains which SCs it applies to, but this was not clear to Alita).
-- Test unclear: she's not sure what it means to “set focus to all focusable elements”, wasn't this about tabbing with the keyboard? 
+- Hm, this page seems to describe what I am looking for. But I'm not sure how to apply this technique. There is a heading “Applicability”, but it does not explain how this technique should be applied _(editor's note: it explains which SCs it applies to, but this was not clear to Alita)_.
+- Ooh, cool! There is a “Test” section, I should probably include this in my test plan. I'm not sure if I understand the instructions, though. What does it mean to “set focus to all focusable elements”? Wasn't this about tabbing with the keyboard? Maybe I should go back to my search engine. 
 
 <!--
 #### How to improve
