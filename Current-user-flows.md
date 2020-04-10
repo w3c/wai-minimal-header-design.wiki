@@ -124,8 +124,8 @@ Note that other existing WAI resources would be better for this scenario (and pr
 * Tutorial
 * Perspectives video 
 
-### Other user analysis
+### Other user analyses
 
 * [WAI 2005 redesign personas](https://www.w3.org/WAI/redesign/personas)
-* [ARRM](https://www.w3.org/WAI/EO/wiki/Role_definition_document)
+* [ARRM Role Definition document](https://www.w3.org/WAI/EO/wiki/Role_definition_document)
 * [Stakeholder Job Stories for Accessibility Guidelines | Silver Community Group](https://www.w3.org/community/silver/stakeholder-job-stories/)
