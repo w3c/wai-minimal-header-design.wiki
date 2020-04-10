@@ -114,10 +114,16 @@ Note that other existing WAI resources would be better for this scenario (and pr
 
 *** 
 
-## Appendix: Where people can land on the WAI website
+## Appendix
+
+### Where people can land on the WAI website
 
 * Understanding page (for WCAG 2.0, WCAG 2.1)
 * Technique page (for WCAG 2.0, WCAG 2.1)
 * WCAG TR document
 * Tutorial
 * Perspectives video 
+
+### Other user analysis
+
+* [WAI 2005 redesign personas](https://www.w3.org/WAI/redesign/personas)
