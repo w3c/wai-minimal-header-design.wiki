@@ -73,14 +73,14 @@ Alita's response when she looks at this Failure Technique:
 <a name="new"></a>
 ## 3. New to WCAG
 
-### 2.1 Use cases
+### 3.1 Use cases
 
 * _As a_ developer, _I want to_ find out how to write accessible code
 * _As a_ designer, _I want to_ find out how to consider accessibility when I design products
 * _As a_ quality assurance engineer, _I want to_ make sure I test products for accessibility problems
 * _As a_ content designer, _I want to_ find out what to take into account if I want my content to be accessible
 
-### 2.2 Scenarios
+### 3.2 Scenarios
 
 #### Antonio
 
