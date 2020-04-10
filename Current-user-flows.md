@@ -91,7 +91,7 @@ Antonio is working on an early redesign for a new project for a large bank. The 
 
 Antonio's reaction as he looks at the Understanding document:
 
-* What am I looking at? Is this a standard? What does 1.4.3 stand for? What's “SC”?
+* What am I looking at? Is this a standard? What does 1.4.3 stand for? What's “SC”? I feel left out.
 * OK, the info in the gray box (success criterion text) is what I was looking for. It's a little complex, I'm not sure how to apply this to my work.
 * The “Intent of this Success Criterion” section is a very long text with scientific references and formulas. This is a turn off.
 * _(If he made it to the bottom of the page, without giving up)_ Ah these “Related Resources” look like they might be useful, but there are a lot of them. How do I know which to use? - Under “Techniques and Failures for Success Criterion 1.4.3 - Contrast (Minimum)”, it looks like this is helpful. There’s a lot to read through, and I guess I’ll take the time to since I think it will give me the information that I need…
