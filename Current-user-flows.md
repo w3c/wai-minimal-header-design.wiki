@@ -7,7 +7,7 @@ The following flows are examples of what some people may currently experience wh
 
 * _As a_ senior developer, _I want to_ help junior team members understand how we comply with WCAG
 * _As an_ accessibility auditor, _I want to_ verify that I have correctly determined the evaluation result for a given success criterion
-* _As an_ accessibility consultant, _I want to_ send resources about accessibility conformance problems to my client's product teams
+* _As an_ accessibility trainer/consultant, _I want to_ send resources about accessibility conformance problems to my client's product teams
 * _As an_ editor of ACT rules, _I want to_ find out how exactly a success criterion applies
 
 ### 1.2 Scenarios 
