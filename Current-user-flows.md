@@ -24,7 +24,7 @@ Sarah's reactions when she looks at this Technique:
 - This page does not make it very clear what it page belongs to. I know this is what they call a “WCAG supporting document”, but it doesn't say it is part of the standard. Will this make enough sense to my colleague?
 - I know these techniques are not required, but it does not indicate that on this page. 
 - From the URL I can see it is technique “H44”, but that does not appear in the `h1` for this page, that's odd.
-- Let's see, which parts of this page should my colleague read? It starts with “Important Information about Techniques”, I should probably tell him to skip that section.
+- Let's see, which parts of this page should my colleague read? It starts with “Important Information about Techniques” -- I'll tell him to skip that section.
 
 <!-- 
 #### How to improve
