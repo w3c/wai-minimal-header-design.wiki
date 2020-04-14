@@ -9,12 +9,13 @@ The following flows are examples of what some people may currently experience wh
 * _As an_ accessibility auditor, _I want to_ verify that I have correctly determined the evaluation result for a given success criterion
 * _As an_ accessibility trainer/consultant, _I want to_ send resources about accessibility conformance problems to my client's product teams
 * _As an_ editor of ACT rules, _I want to_ find out how exactly a success criterion applies
+* _As a_ corporate trainer / university instructor, _I want to_ verify that I am teaching WCAG correctly
 
 ### 1.2 Scenarios 
 
 #### Sarah
 
-* **Role**: senior developer and accessibility advocate. She coaches junior and medior developers, influences larger architectural decisions and hosts internal workshops about accessibility awareness.
+* **Role**: senior developer and accessibility advocate. She coaches junior and medior developers, influences larger architectural decisions and hosts internal workshops about coding for accessibility.
 * **Accessibility experience level**: expert
 
 Sarah's team built a date picker that will be audited for WCAG 2.1 conformance. At the team meeting, there were some worries about whether the date picker would pass the audit. She knows there is a sufficient technique that shows how they have done it, she wants to look up that technique. She has QuickRef bookmarked. In the QuickRef, she filters for Sufficient Techniques and selects “Controls”. She finds “1.3.1 Info and Relationships”. There is a lot of content, even Flash techniques. She returns to the filters and turns off Flash. She finds the Technique she wants ([Technique H44](https://www.w3.org/WAI/WCAG21/Techniques/html/H44.html)). She is very comfortable with it. Now she wants to send it to her colleague, but… 
@@ -36,6 +37,12 @@ In an ideal flow, Sarah would find:
 * Section with “Important Information about Techniques” exists at the bottom or on a separate page. 
 -->
 
+#### Mei
+
+* **Role**: university instructor, teaches general web development and a course specifically about accessibility standards
+* **Accessibility experience level**: expert
+
+Mei has been a web development teacher for years and has always had a large accessibility component in her courses. She wants her students to use different heuristics, including easy checks, to audit for accessibility. She has them study [Accessibility Principles](https://www.w3.org/WAI/fundamentals/accessibility-principles/) for background, then identify for each issue the Principle, the Guideline and Success Criterion, using [How To Meet WCAG (“QuickRef”)](https://www.w3.org/WAI/WCAG21/quickref/). However, QuickRef often refers to success criteria but does not explain what it is or even link to information about it. This is confusing to Mei and her students. They would like to know exactly how SCs fit into WCAG and checking for accessibility.
 *** 
 
 <a name="medium"></a>
@@ -121,6 +128,7 @@ Emma works at a start-up that builds software for the education sector. A large 
 
 Emma's first responses as she scrolls through the Techniques document:
 
+* The first section says “Important Information about Techniques”, so that's probably important, let me read it. I don't understand what this means. Also, it does not help with my table problem, maybe I need to look at different parts of this page. 
 * Under “Applicability” is says “Sufficient as a way to meet an unwritten technique”, what does sufficient mean here? And what is an unwritten technique? I'm confused.
 * (She scrolls through the page) Hey, it does look like they are recommending to use tables… there is a code example with tables.
 * Let's see what else is here. Interesting, under Resources there is some information about the relevant HTML elements. Not sure if still relevant, they are HTML 4.01 examples, but HTML 5 has been out for ages! 
