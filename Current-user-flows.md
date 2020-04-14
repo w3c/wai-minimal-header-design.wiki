@@ -9,7 +9,7 @@ The following flows are examples of what some people may currently experience wh
 * _As an_ accessibility auditor, _I want to_ verify that I have correctly determined the evaluation result for a given success criterion
 * _As an_ accessibility trainer/consultant, _I want to_ send resources about accessibility conformance problems to my client's product teams
 * _As an_ editor of ACT rules, _I want to_ find out how exactly a success criterion applies
-* _As a_ corporate trainer / university instructor, _I want_ my students to understand WCAG supporting materials
+
 
 ### 1.2 Scenarios 
 
@@ -37,17 +37,7 @@ In an ideal flow, Sarah would find:
 * Section with “Important Information about Techniques” exists at the bottom or on a separate page. 
 -->
 
-#### Mei
 
-* **Role**: university instructor, teaches general web development and a course specifically about accessibility standards
-* **Accessibility experience level**: expert
-
-Mei has been a web development teacher for years and has always had a large accessibility component in her courses. She wants her students to use different heuristics, including [Easy Checks](https://www.w3.org/WAI/test-evaluate/preliminary/) and [Accessibility Principles](https://www.w3.org/WAI/fundamentals/accessibility-principles/), to audit for accessibility. She has them identify the Principle, the Guideline and Success Criterion for each issue, using [How To Meet WCAG (“QuickRef”)](https://www.w3.org/WAI/WCAG21/quickref/). 
-
-What may thinks when she uses QuickRef and the Techniques and Understanding documents it links out to: 
-
-* QuickRef does not explain what Success Criteria (SCs) are, this confuses my students. Will they understand how SCs fit into WCAG and checking for accessibility?
-* When my students land on an Understanding or Techniques pages from QuickRef, that page does not really explain what SCs are either.
 
 *** 
 
@@ -59,6 +49,7 @@ What may thinks when she uses QuickRef and the Techniques and Understanding docu
 
 * _As a_ QA engineer, _I want to_ verify if what I suspect is a problem is indeed a problem according to WCAG
 * _As a_ developer, _I want to_ make sure that the way I've implemented this criterion is sufficiently accessible according to WCAG
+* _As a_ corporate trainer / university instructor, _I want_ my students to understand WCAG supporting materials
 
 ### 2.2 Scenarios
 
@@ -81,6 +72,18 @@ Alita's response when she looks at this Failure Technique:
 - Provide a clear link that explains what a Technique of the Failure type entails
 - Improve the content (_outside scope of this project_)
 -->
+
+#### Mei
+
+* **Role**: university instructor, teaches general web development and a course specifically about accessibility standards
+* **Accessibility experience level**: expert
+
+Mei has been a web development teacher for years and has always had a large accessibility component in her courses. She wants her students to use different heuristics, including [Easy Checks](https://www.w3.org/WAI/test-evaluate/preliminary/) and [Accessibility Principles](https://www.w3.org/WAI/fundamentals/accessibility-principles/), to audit for accessibility. She has them identify the Principle, the Guideline and Success Criterion for each issue, using [How To Meet WCAG (“QuickRef”)](https://www.w3.org/WAI/WCAG21/quickref/). 
+
+What may thinks when she uses QuickRef and the Techniques and Understanding documents it links out to: 
+
+* QuickRef does not explain what Success Criteria (SCs) are, this confuses my students. Will they understand how SCs fit into WCAG and checking for accessibility?
+* When my students land on an Understanding or Techniques pages from QuickRef, that page does not really explain what SCs are either.
 
 *** 
 <a name="new"></a>
