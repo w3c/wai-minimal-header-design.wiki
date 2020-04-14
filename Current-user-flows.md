@@ -46,7 +46,8 @@ Mei has been a web development teacher for years and has always had a large acce
 
 What may thinks when she uses QuickRef and the Techniques and Understanding documents it links out to: 
 
-* QuickRef does not explain what Success Criteria are, this confuses my students. Will they understand how SCs fit into WCAG and checking for accessibility?
+* QuickRef does not explain what Success Criteria (SCs) are, this confuses my students. Will they understand how SCs fit into WCAG and checking for accessibility?
+* When my students land on an Understanding or Techniques pages from QuickRef, that page does not really explain what SCs are either.
 
 *** 
 
