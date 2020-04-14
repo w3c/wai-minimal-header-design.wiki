@@ -117,11 +117,15 @@ Note that other existing WAI resources would be better for this scenario (and pr
 * **Role**: medior developer. She builds front-end components and this is her first project where accessibility is a strong requirement
 * **Accessibility experience level**: new to accessibility
 
-Emma at a start-up that builds software for the education sector. A large new client requires accessibility standard compliance and the team is determined to get it right. Emma is tasked with building a widget that displays test results compared across three different groups. She remembers something about tables being inaccessible, but decides to use a search engine to verify. She finds [Technique H51: Using table markup to present tabular information](https://www.w3.org/WAI/WCAG21/Techniques/html/H51).
+Emma works at a start-up that builds software for the education sector. A large new client requires accessibility standard compliance and the team is determined to get it right. Emma is tasked with building a widget that displays test results compared across three different groups. She remembers something about tables being inaccessible, but decides to use a search engine to verify. She finds [Technique H51: Using table markup to present tabular information](https://www.w3.org/WAI/WCAG21/Techniques/html/H51).
 
 Emma's first responses as she scrolls through the Techniques document:
 
-* (She scrolls through the page) Hey, it looks like they are recommending to use tables as there is an HTML example with tables.
+* Under “Applicability” is says “Sufficient as a way to meet an unwritten technique”, what does sufficient mean here? And what is an unwritten technique? I'm confused.
+* (She scrolls through the page) Hey, it does look like they are recommending to use tables… there is a code example with tables.
+* Let's see what else is here. Interesting, under Resources there is some information about the relevant HTML elements. Not sure if still relevant, they are HTML 4.01 examples, but HTML 5 has been out for ages! 
+* So how should I correctly write a `table`? Under tests it says I should at least use `table`, `tr`, `th` and `td`.
+* Maybe I should read that description after all… It's just a bit long.
 
 *** 
 
