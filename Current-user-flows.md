@@ -42,7 +42,12 @@ In an ideal flow, Sarah would find:
 * **Role**: university instructor, teaches general web development and a course specifically about accessibility standards
 * **Accessibility experience level**: expert
 
-Mei has been a web development teacher for years and has always had a large accessibility component in her courses. She wants her students to use different heuristics, including [Easy Checks](https://www.w3.org/WAI/test-evaluate/preliminary/) and [Accessibility Principles](https://www.w3.org/WAI/fundamentals/accessibility-principles/), to audit for accessibility. She has them identify the Principle, the Guideline and Success Criterion for each issue, using [How To Meet WCAG (“QuickRef”)](https://www.w3.org/WAI/WCAG21/quickref/). However, QuickRef often refers to success criteria but does not explain what it is or even link to information about it. This is confusing to Mei and her students. They would like to know exactly how SCs fit into WCAG and checking for accessibility.
+Mei has been a web development teacher for years and has always had a large accessibility component in her courses. She wants her students to use different heuristics, including [Easy Checks](https://www.w3.org/WAI/test-evaluate/preliminary/) and [Accessibility Principles](https://www.w3.org/WAI/fundamentals/accessibility-principles/), to audit for accessibility. She has them identify the Principle, the Guideline and Success Criterion for each issue, using [How To Meet WCAG (“QuickRef”)](https://www.w3.org/WAI/WCAG21/quickref/). 
+
+What may thinks when she uses QuickRef and the Techniques and Understanding documents it links out to: 
+
+* QuickRef does not explain what Success Criteria are, this confuses my students. Will they understand how SCs fit into WCAG and checking for accessibility?
+
 *** 
 
 <a name="medium"></a>
