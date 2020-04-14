@@ -112,6 +112,17 @@ Note that other existing WAI resources would be better for this scenario (and pr
 - [Easy Checks, Contrast ratio ("color contrast") section](https://www.w3.org/WAI/test-evaluate/preliminary/#contrast)
 - [Tips for Getting Started Designing for Web Accessibility, Provide sufficient contrast between foreground and background](https://www.w3.org/WAI/tips/designing/#provide-sufficient-contrast-between-foreground-and-background)
 
+#### Emma 
+
+* **Role**: medior developer. She builds front-end components and this is her first project where accessibility is a strong requirement
+* **Accessibility experience level**: new to accessibility
+
+Emma at a start-up that builds software for the education sector. A large new client requires accessibility standard compliance and the team is determined to get it right. Emma is tasked with building a widget that displays test results compared across three different groups. She remembers something about tables being inaccessible, but decides to use a search engine to verify. She finds [Technique H51: Using table markup to present tabular information](https://www.w3.org/WAI/WCAG21/Techniques/html/H51).
+
+Emma's first responses as she scrolls through the Techniques document:
+
+* (She scrolls through the page) Hey, it looks like they are recommending to use tables as there is an HTML example with tables.
+
 *** 
 
 ## Appendix
