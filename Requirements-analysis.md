@@ -56,6 +56,7 @@ W3C/WAI's Supporting Documents are for two major groups:
 * A **content strategist** wants to assess whether the content in a new feature has accessibility implications
 * An **accessibility auditor** wants to verify if something was built conform the standard
 
+See also the more comprehensive [current user flows](https://github.com/w3c/wai-wcag-supporting-documents-redesign/wiki/Current-user-flows).
 
 <a name="scope"></a>
 
