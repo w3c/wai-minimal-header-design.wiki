@@ -69,7 +69,7 @@ The following is the level of priority for the redesign of the support documents
 - Understanding
 - Techniques (including "Sufficient", "Advisory", and "Failure")
 
-Apply the redesign, improve the user interface, improve findability, and remove outdated guidance in these documents.
+Apply the redesign, improve the user interface, improve findability, and make recommendations on how to treat outdated guidance.
 
 ### Priority 2
 
