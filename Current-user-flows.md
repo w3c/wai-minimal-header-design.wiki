@@ -7,7 +7,7 @@ The following flows are examples of what some people may currently experience wh
 
 ### 1.1 Use cases
 
-* _As a_ senior developer, _I want to_ help junior team members understand how we comply with WCAG
+* _As a_ senior developer, _I want to_ help entry-level team members understand how we comply with WCAG
 * _As an_ accessibility auditor, _I want to_ verify that I have correctly determined the evaluation result for a given success criterion
 * _As an_ accessibility trainer/consultant, _I want to_ send resources about accessibility conformance problems to my client's product teams
 * _As an_ editor of ACT rules, _I want to_ find out how exactly a success criterion applies
@@ -17,7 +17,7 @@ The following flows are examples of what some people may currently experience wh
 
 #### Sarah
 
-* **Role**: senior developer and accessibility advocate. She coaches junior and medior developers, influences larger architectural decisions and hosts internal workshops about coding for accessibility.
+* **Role**: senior developer and accessibility advocate. She coaches entry-level and mid-level developers, influences larger architectural decisions and hosts internal workshops about coding for accessibility.
 * **Accessibility experience level**: expert
 
 Sarah's team built a date picker that will be audited for WCAG 2.1 conformance. At the team meeting, there were some worries about whether the date picker would pass the audit. She knows there is a sufficient technique that shows how they have done it, she wants to look up that technique. She has QuickRef bookmarked. In the QuickRef, she filters for Sufficient Techniques and selects “Controls”. She finds “1.3.1 Info and Relationships”. There is a lot of content, even Flash techniques. She returns to the filters and turns off Flash. She finds the Technique she wants ([Technique H44](https://www.w3.org/WAI/WCAG21/Techniques/html/H44.html)). She is very comfortable with it. Now she wants to send it to her colleague, but… 
@@ -58,7 +58,7 @@ In an ideal flow, Sarah would find:
 #### Alita
 
 * **Role**: QA engineer. When developers have finished building a new feature, she verifies it if works as it should and files bugs when it does.
-* **Accessibility experience level**: medior: she worked on projects that required it, and has some experience testing for it
+* **Accessibility experience level**: mid-level: she worked on projects that required it, and has some experience testing for it
 
 The team is due to ship the new internal hour reporting tool in two months. The first iteration is almost done. Alita, QA engineer, has a peak into the newly built account management page. When she tries it out with keyboard, she finds that half of the controls are not in the keyboard order. Surely, there must be a WCAG problem here. She uses a search engine to find a clear explanation of the issue. Via a blog post, she ends up on [Understanding Success Criterion 2.4.7: Focus Visible](https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html). From there, she sees [F78: Failure of Success Criterion 2.4.7 due to styling element outlines and borders in a way that removes or renders non-visible the visual focus indicator](https://www.w3.org/WAI/WCAG21/Techniques/failures/F78).
 
@@ -132,7 +132,7 @@ Note that other existing WAI resources would be better for this scenario (and pr
 
 #### Emma 
 
-* **Role**: medior developer. She builds front-end components and this is her first project where accessibility is a strong requirement
+* **Role**: mid-level developer. She builds front-end components and this is her first project where accessibility is a strong requirement
 * **Accessibility experience level**: new to accessibility
 
 Emma works at a start-up that builds software for the education sector. A large new client requires accessibility standard compliance and the team is determined to get it right. Emma is tasked with building a widget that displays test results compared across three different groups. She remembers something about tables being inaccessible, but decides to use a search engine to verify. She finds [Technique H51: Using table markup to present tabular information](https://www.w3.org/WAI/WCAG21/Techniques/html/H51).
