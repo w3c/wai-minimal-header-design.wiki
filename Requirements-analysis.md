@@ -13,7 +13,7 @@
 
 ## Purpose 
 
-WAI produces Supporting Documents ([list](#resources)) that are meant to help web developers and content producers effectively implement accessibility standards. The project proposes to redesign how these are presented in order to make supporting materials easier to discover, navigate, and apply to web projects.  
+WAI produces Supporting Documents ([list](https://github.com/w3c/wai-wcag-supporting-documents-redesign/wiki/Full-list-of-WAI-supporting-documents)) that are meant to help web developers and content producers effectively implement accessibility standards. The project proposes to redesign how these are presented in order to make supporting materials easier to discover, navigate, and apply to web projects.  
 
 <a name="background"></a>
 
