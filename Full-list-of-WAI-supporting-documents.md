@@ -1,4 +1,4 @@
-### AG WG: Technique, Understanding, Failure
+### AG WG: Techniques for WCAG, Understanding WCAG
 
 * **Contact**: Michael
 * **Included**: Definitely
