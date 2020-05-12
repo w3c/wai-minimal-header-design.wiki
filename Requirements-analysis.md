@@ -80,9 +80,10 @@ To make our accessibility information easier to find, we could expose most or al
 - Techniques (including "Sufficient", "Advisory", and "Failure")
 
 #### Likely add-ons (have very similar approach to the above)
-- CoGa design principles
-- Low Vision practices
 - ACT Rules
+- COGA supplemental guidance
+- Low vision supplemental guidance
+- Mobile supplemental guidance
 
 #### Possible add-ons (have a slightly different approach)
 - ARIA Authoring Practices
@@ -94,7 +95,7 @@ To make our accessibility information easier to find, we could expose most or al
 
 ### Exclusions
 
-Explicitly not included in this proposal are: 
+Explicitly not included in scope of this project: 
 
 * improving the content of actual guidance
 
