@@ -1,4 +1,4 @@
-(Feedback welcome at wai-eo-editors@w3.org or as issues in this repository)
+(Feedback welcome at wai-eo-editors@w3.org or as [issues in this repository](https://github.com/w3c/wai-wcag-supporting-documents-redesign/issues))
 
 ## Table of contents
 
