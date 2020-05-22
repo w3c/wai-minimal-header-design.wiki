@@ -1,5 +1,4 @@
-
-**_STATUS:_ This is an incomplete, in-progress draft.**
+(Feedback welcome at wai-eo-editors@w3.org or as issues in this repository)
 
 ## Table of contents
 
