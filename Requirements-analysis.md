@@ -25,6 +25,7 @@ W3C/WAI has a wealth of guidance on how to make the web accessible by applying o
 * **indication of accuracy**: WAI website includes guidance, some old guidance, and a lot in between. Indicating accuracy or age of content should help. 
 * **indication production readiness**: we have some technical guidance that explains how to use a technology, but leaves browser support / known browser bugs out of scope (see [aria-practices/issue-353#comment-368091861](https://github.com/w3c/aria-practices/issues/353#issuecomment-368091861), also the [aria-at](https://github.com/w3c/aria-at) project). Developers may implement patterns that won't work well (now). Not our fault, _clearer labeling_ and _compatibility info_ could avoid potential inaccessibility (maybe complemented with “Tell AT vendor about this bug” button)
 * **indication of requiredness**: a lot of our guidance is _a_ way to approach a problem, not the only way. 
+  * For instance, individual Techniques and Understanding pages must list that they are informative/non-normative.
 
 <a name="objectives"></a>
 
