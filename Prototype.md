@@ -6,6 +6,8 @@ Original Technique H48: https://www.w3.org/WAI/WCAG21/Techniques/html/H48
 
 Proposal redesigned Technique H48: https://w3c.github.io/wai-wcag-supporting-documents-redesign/2020-07-15-prototype.html
 
+Below is a list of changes, organised by how we think it can help users, from a user's perspective.
+
 ### When I land on a Technique, I want to know where I am, get context
 
 * Added [WAI 'simple' header](https://wai-website-theme.netlify.app/components/tool-header/), to reassure user they are on a W3C page, on a WAI page
