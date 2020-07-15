@@ -2,9 +2,9 @@
 
 In this prototype, we're addressing a number of the identified user needs.
 
-Original: https://www.w3.org/WAI/WCAG21/Techniques/html/H48
+Original Technique H48: https://www.w3.org/WAI/WCAG21/Techniques/html/H48
 
-Proposal:
+Proposal redesigned Technique H48: https://w3c.github.io/wai-wcag-supporting-documents-redesign/2020-07-15-prototype.html
 
 ### When I land on a Technique, I want to know where I am, get context
 
