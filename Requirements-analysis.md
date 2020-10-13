@@ -33,8 +33,8 @@ W3C/WAI has a wealth of guidance on how to make the web accessible by applying o
 ## Objectives
 
 * make guidance easy to **discover** (via the WAI site, QuickRef, search engines and third party sites)
-* make guidance easy to **understand** (once found)
-* make guidance easy to **apply** (once understood)
+* make guidance easy to **understand** and **apply** guidance (once found)
+* make it easier to understand how a piece of guidance fits in the larger ecosystem of guidance
 * include more effective ways for users to be confident that specific guidance is:  
   * timely and relevant in current technology environments 
   * well-supported by assistive technologies
