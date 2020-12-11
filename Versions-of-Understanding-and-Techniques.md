@@ -13,6 +13,10 @@ For AG WG and WAI staff:
 
 * Sure I'd like to meet WCAG 2.2 when we can get to it. Right now we are legally required to meet 2.0, so I need to prioritize those things first.
 
+## Scenarios
+
+@@
+
 ## Considerations / Issues
 
 * No 2.0 SCs changed in 2.1. In 2.2, one SC might change.
