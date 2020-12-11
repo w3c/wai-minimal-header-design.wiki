@@ -19,8 +19,10 @@ For AG WG and WAI staff:
 
 ## Considerations / Issues
 
-* No 2.0 SCs changed in 2.1. In 2.2, one SC might change.
+* No 2.0 SCs changed in 2.1. 
+* In 2.2, one SC might change, but there are also ripple effects across understanding documents and techniques from changes that do not apply to 2.1/2.0.
 * Currently QuickRef links to 2.1 -- even when filtered for 2.0.
+* There are old techniques (like for Flash) that should be kept for posterity
 
 ## Straw proposal
 
