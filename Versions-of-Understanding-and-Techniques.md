@@ -21,7 +21,7 @@ For AG WG and WAI staff:
 ## Straw proposal
 
 * One set of Understanding and Techniques (redirect the old ones)
-* Every one will indicate which version it applies to [@@ draft prototype]
+* Every one will indicate which version it applies to (example: [Non-text content](https://draft-wcag-redesign.netlify.app/understanding/non-text-content))
 * The list of all will indicate which ones were added for 2.1 or 2.2 [@@ draft prototype]
 * For the SC with different information for different versions, the same page will provide both versions. Depending on the difference, it could be sections with different headers, a toggle, or other - to be determined
 
