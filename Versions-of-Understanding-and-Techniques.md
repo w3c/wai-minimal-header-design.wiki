@@ -28,4 +28,5 @@ For AG WG and WAI staff:
 
 
 
+![list of understanding documents, some have 'added in 2.1' in italics behind the title](https://hiddedevries.nl/21.png)
 
