@@ -82,7 +82,7 @@ To make our accessibility information easier to find, we could expose most or al
 
 #### Likely add-ons (have very similar approach to the above)
 - ACT Rules
-- COGA supplemental guidance
+- COGA design guide - see the [requirements](https://www.w3.org/WAI/GL/task-forces/coga/wiki/Requirements_for_Design_Guide_in_WAI_Supporting_Documents)
 - Low vision supplemental guidance
 - Mobile supplemental guidance
 
