@@ -51,3 +51,32 @@
 <ul>
   <li>Is "All Rules" clear enough? Or do we need "List of All Rules"? Con: "List of All Supplemental Guidance" is really long.</li>
 </ul>
+
+<h2>Footers</h2>
+<p><strong><em>straw proposals:</em></strong></p>
+<h3>ACT Rules</h3>
+<p><strong>Date:</strong> This  Rule was  updated 00 Month 2021. First published Month 2021.</p>
+<p><strong>Authors:</strong> Name One, Name Two, Name Three, Name Four, Name Five. <strong>Contributors:</strong> Name Six and <a href="https://www.w3.org/community/act-r/participants">ACT Rules CG participants</a>.</p>
+<p>This Rule was developed by the <a href="https://www.w3.org/community/act-r/">ACT Rules Community Group (CG)</a> as part of the <a href="WAI-Tools">WAI-Tools project</a>, co-funded by the European Commission. The user interface was developed by Wilco Fiers and Hidde de Vries as part of the <a href="https://www.w3.org/WAI/about/projects/wai-coop/">WAI-CooP project</a>, co-funded by the European Commission.</p>
+<hr>
+<h3>WCAG Techniques and Understanding</h3>
+<p><strong>Date:</strong> Updated 00 Month 2021. First published Month 2021.</p>
+<p><strong>Developed by <a href="https://www.w3.org/groups/wg/ag/participants">Accessibility Guidelines Working Group (AG WG) Participants</a></strong> (Co-Chairs: Alastair Campbell, Charles Adams, Rachael Bradley Montgomery. W3C Staff Contact: Michael Cooper).</p>
+<p>The content was developed as part of the WAI-Core projects funded by U.S. Federal funds. See <a href="https://www.w3.org/WAI/about/projects/">WAI-Core project information and disclaimers</a>. The user interface was developed by Hidde de Vries with contributions from Shadi Abour-Zahra and Shawn Lawton Henry, as part of the <a href="https://www.w3.org/WAI/about/projects/wai-guide/">WAI-Guide project</a>, co-funded by the European Commission.</p>
+<hr>
+<h3>Supplemental Guidance</h3>
+...
+<hr>
+<h3>Listings (Eval Tools, Authoring Tools, Courses, Policies)</h3>
+<p><em>below is incomplete draft</em></p>
+@@
+<p><strong>Date:</strong> @@ Information on specific evaluation tools is updated frequently, as we receive it. In the "Detailed Information" for each tool, there is an "Information updated:" date. This user interface was updated in March 2016. The list was first published in March 2006.</p>
+<p><strong>Editors:</strong> @@name, @@name. <strong>Contributors:</strong> @@name, @@name, and <a href="https://www.w3.org/groups/wg/@@wg/participants">participants of the @@WG</a>.</p>
+<p>Developed by the @@ Working Group (<a href="http://www.w3.org/WAI/@@/">@@WG</a>). Developed as part of the <a href="https://www.w3.org/WAI/@@/">WAI-@@ project</a>, @@co-funded by the European Commission.</p>
+@@
+<hr>
+<h3>For Reference: Standard Template</h3>
+<p><strong>Date:</strong> Updated @@ Month 2021. First published Month 20@@. <a href="@@">Changelog</a>.</p>
+<p><strong>Editors:</strong> @@name, @@name. <strong>Contributors:</strong> @@name, @@name, and <a href="https://www.w3.org/groups/wg/@@wg/participants">participants of the @@WG</a>. <a href="">Acknowledgements</a> lists contributors and credits.</p>
+<p>Developed by the @@ Working Group (<a href="http://www.w3.org/WAI/@@/">@@WG</a>). Developed as part of the <a href="https://www.w3.org/WAI/@@/">WAI-@@ project</a>, @@co-funded by the European Commission.</p>
+
