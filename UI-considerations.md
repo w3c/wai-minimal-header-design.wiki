@@ -1,5 +1,5 @@
 <h2>Title and Nav wording</h2>
-<p><em><strong>straw proposal:</strong></em></p>
+<p><em>(OKed by Shawn, Shadi, Hidde, Steve)</em></p>
 <div class="widetable">
   <table border="1">
     <tbody>
