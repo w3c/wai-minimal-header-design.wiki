@@ -1,11 +1,11 @@
-<h2>Title and Nav wording</h2>
+<h2>Banner and Nav wording</h2>
 <p><em>(OKed by Shawn, Shadi, Hidde, Steve)</em></p>
 <div class="widetable">
   <table border="1">
     <tbody>
       <tr>
         <th scope="col" align="left" valign="top">docs</th>
-        <th scope="col" align="left">title</th>
+        <th scope="col" align="left">banner</th>
         <th scope="col" align="left">nav</th>
       </tr>
       <tr>
