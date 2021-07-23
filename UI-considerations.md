@@ -1,5 +1,5 @@
 <h2>Banner and Nav wording</h2>
-<p><em>(OKed by Shawn, Shadi, Hidde, Steve)</em></p>
+<p><em>(OK with Shawn, Shadi, Hidde, Steve)</em></p>
 <div class="widetable">
   <table border="1">
     <tbody>
