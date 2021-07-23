@@ -9,8 +9,8 @@
         <th scope="col" align="left">nav</th>
       </tr>
       <tr>
-        <th scope="row" align="left" valign="top">Act Rules</th>
-        <td valign="top">Act Rules for WCAG 2</td>
+        <th scope="row" align="left" valign="top">ACT Rules</th>
+        <td valign="top">ACT Rules for WCAG 2</td>
         <td valign="top">All Rules ,  About Rules ,  All WCAG 2 Guidance</td>
       </tr>
       <tr>
