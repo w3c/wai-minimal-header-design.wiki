@@ -5,6 +5,7 @@
   <li>Instead of "Supplemental Guidance" shall the banner and nav be "Additional Guidance" or something else?</li>
 </ul>
 
+<p><strong>questions:<strong></p>
 <p><em>(OK with Shawn, Shadi, Hidde, Steve)</em></p>
 <div class="widetable">
   <table border="1">
@@ -53,7 +54,7 @@
     </tbody>
   </table>
 </div>
-<p><strong>questions:<strong></p>
+
 
 <h2>Footers</h2>
 <p><strong><em>straw proposals:</em></strong></p>
