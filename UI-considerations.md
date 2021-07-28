@@ -1,4 +1,29 @@
-<h2>Banner and Nav wording</h2>
+* [Summaries](#summaries)
+* [Banner and Nav wording](#banner-nav)
+* [Footers](#footers)
+* [Sidebars](#sidebars)
+
+*** 
+
+<h2 id="summaries">Summaries</h2>
+<p><strong><em>straw proposal:</em></strong></p>
+<p>Summaries are short, high-level descriptions of a page or set of pages.</p>
+<h3>Summary on “All” page</h3>
+<h4>User questions to answer</h4>
+<ul>
+  <li>What is this set of documents?</li>
+  <li>Where do I find out more about this type of document?</li>
+  <li>Where do I find out more about all types of documents?</li>
+</ul>
+<h3>Summary on individual pages</h3>
+<h4>User questions to answer</h4>
+<ul>
+  <li>What type of document am I looking at?</li>
+  <li>How does it relate to WCAG?</li>
+  <li>Is it required? (?)
+</ul>
+
+<h2 id="banner-nav">Banner and Nav wording</h2>
 
 <ul>
   <li>Is "All Rules" clear enough? Or do we need "List of All Rules"? Con: "List of All Supplemental Guidance" is really long.</li>
@@ -56,7 +81,7 @@
 </div>
 
 
-<h2>Footers</h2>
+<h2 id="footers">Footers</h2>
 <p><strong><em>straw proposals:</em></strong></p>
 <h3>ACT Rules</h3>
 <p><strong>Date:</strong> This  Rule was  updated 00 Month 2021. First published Month 2021.</p>
@@ -84,3 +109,6 @@
 <p><strong>Editors:</strong> @@name, @@name. <strong>Contributors:</strong> @@name, @@name, and <a href="https://www.w3.org/groups/wg/@@wg/participants">participants of the @@WG</a>. <a href="">Acknowledgements</a> lists contributors and credits.</p>
 <p>Developed by the @@ Working Group (<a href="http://www.w3.org/WAI/@@/">@@WG</a>). Developed as part of the <a href="https://www.w3.org/WAI/@@/">WAI-@@ project</a>, @@co-funded by the European Commission.</p>
 
+<h2 id="sidebars">Sidebars</h2>
+<p><strong><em>straw proposal:</em></strong></p>
+<p>Sidebars provide information tangential to a page. Note that on small screens it will display below the content, so if any information is essential, consider repeating it in the main content.</p>
