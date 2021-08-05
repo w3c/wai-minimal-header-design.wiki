@@ -1,219 +1,167 @@
-* [User Experience](#ux)	
-* [Banner and Nav wording](#banner-nav)
-* [About Boxes in All Pages](#about-boxes)
-* [About Pages](#about-pages)
-* [Individual Pages](#individual)	
-* [Sidebars](#sidebars)
-* [Footers](#footers)
-* Archived: [Summaries](#summaries)	
+(Feedback welcome at wai-eo-editors@w3.org or as [issues in this repository](https://github.com/w3c/wai-wcag-supporting-documents-redesign/issues))
 
-<hr>
-<h2 id="ux">User Experience</h2>
-<p>Background: <a href="https://github.com/w3c/wai-wcag-supporting-documents-redesign/wiki/Requirements-analysis"> Requirements Analysis for WCAG supporting documents design</a>, <a href="https://github.com/w3c/wai-wcag-supporting-documents-redesign/wiki/Current-user-flows ">current user workflows</a></p>
-<p>User experience issues can be broadly categorized by users' frequency-of-use and knowledge of WCAG docs:</p>
-<ol>
-  <li><strong>Regular users</strong>
-    <ol ol type="i">
-      <li>Understand what the different docs are, that they are not required for conformance, etc.</li>
-      <li>Think they understand, yet are not clear or have misunderstandings</li>
-      <li>Have misunderstandings &amp;/or are not confident in their understanding</li>
-    </ol>
-  </li>
-  <li><strong>Landing users</strong> (e.g., gets to a page from a search engine) &mdash; Some know nothing about WCAG. Some have heard of WCAG, yet few know anything about the different docs.</li>
-</ol>
-<p>Design note: The side bar is at the end of the reading order for screen readers, small viewports, high zoom, and large text. Therefore, important information that is needed up front should not be only in the sidebar.</p>
-<p>Information note: It is very important the users know that these are informative, not normative, not required for conformance to WCAG.</p>
-<p><strong>UI priorities. Those user experiences and notes lead to these UI priorities:</strong></p>
-<ol>
-  <li>On all pages, put brief description with important points (e.g., not required) &quot;front and center&quot; for all users. </li>
-  <ul>
-    <li>Include links to more info.</li>
-    <li>Make it easy for regular users to &quot;mask out&quot; and don't include info there that regular users need to see (because they will mask it out).</li>
-  </ul>
-</ol>
-<h3>WCAG Techniques &amp; Understanding WCAG</h3>
-<p>How users can get where:</p>
-<ul>
-  <li>In WCAG itself, for each SC, the first link is to Understanding, the second is to How to Meet (quickref).</li>
-  <li>In Understanding docs, Techniques are listed by sufficient, advisory, failures.</li>
-  <li>In the QuickRef, there is a link to Understanding, and expand to show Techniques links.</li>
-  <li>Search engines give links to Understanding and Techniques. Not usually to WCAG directly or to the quickref (unless search terms specific to those)?</li>
-</ul>
-<p>Range of experiences:</p>
-<ul>
-  <li>Most regular users will use the QuickRef as their primary way around, and jump in and out of the Understanding docs and the Techniques.</li>
-  <li>Some people will occasionally dive into a single topic (from WCAG itself, from search engine, etc.) &mdash; reading the Understanding doc and several of its Techniques.</li>
-  <li>Walking the docs (that is, going from one to the next)
-    <ul>
-      <li>Understanding docs &mdash; rare yet happens, so supported non-intrusively (&quot;next&quot; at bottom of page, not top)</li>
-      <li>Techniques &mdash; not known and thus not supported </li>
-    </ul>
-  </li>
-</ul>
-<p>Examples from <a href="https://github.com/w3c/wai-wcag-supporting-documents-redesign/wiki/Current-user-flows">Current user flows</a>:</p>
-<ul>
-  <li>Expert user looking for a specific technique that she remembers. Goes to QuickRef, filters, and finds link to the technique.</li>
-  <li>QA person uses search engine, gets to Understanding, then Technique.</li>
-  <li>Newbie searches for &quot;color contrast rules&quot; and gets to Understanding.</li>
-  <li>Newbie searches for info on table accessibility and gets to a Technique.</li>
-</ul>
-<p>More specific user journey example: Jan knows WCAG fairly well as Jan does accessibility audits of their organizations main websites annually. Jan has bookmarked the WCAG-EM Report Tool and the Quick Ref. When Jan is doing an audit, Jan frequently needs to check the Understanding docs and some Techniques. Common workflow:</p>
-<ol>
-  <li>From the Report Tool or Quick Ref, go to an Understanding doc.</li>
-  <li>Skim some sections and read carefully other sections.</li>
-  <li>Go to a Technique.</li>
-  <li>Go back to the Understanding doc.</li>
-  <li>Go to another Technique.</li>
-  <li>Go back to the Understanding doc.</li>
-</ol>
-<h3> ACT Rules</h3>
-<p>Users:</p>
-<ul>
-  <li>Target users is  limited &mdash; mostly eval tool developers and test methodology developers.</li>
-  <li>Occasionally others might look at these, e.g., when debating the finer points of conformance to a specific success criteria.</li>
-  <li>People may land on a Rule (from search engine), when  they would be better served by a Technique &amp;/or Understanding doc.</li>
-  <li>Most people will probably get to an individual Rule from an Understanding doc or Technique. Common user journey is similar to Jan above: From Understanding, to a Rule, back to Understanding, to another Rule, back to Understanding.</li>
-  <li>Seldom will users walk through the Rules.</li>
-</ul>
-<p style="background:#FFC">@@ list which SC &amp;/or T4echnique it applies to ?</p>
-<h3> Supplemental Guidance</h3>
-<p>Users:</p>
-<ul>
-  <li>Users will get to these from: ...</li>
-  <li>Some users may walk the guidance.</li>
-  <li>...</li>
-</ul>
-<h3>ARIA APG</h3>
-<p>...</p>
-<hr>
-<h2 id="banner-nav">Banner and Nav wording</h2>
-<p><strong>open issues:<strong></p>
-<ul>
-  <li>&quot;ACT Rules&quot; vs &quot;Test Rules for  WCAG 2&quot; or &quot;WCAG 2 Test Rules&quot; ? &mdash; In Techniques and Understanding, they went with &quot;Test Rules&quot;. The Rules use the 
-    Accessibility Conformance Testing (ACT) Rules Format, and the TF and CG is called &quot;ACT Rules&quot;. Maybe we want to leave &quot;ACT Rules&quot; as mostly internal terminology, and use &quot;Test Rules for  WCAG 2&quot; or &quot;WCAG 2 Test Rules&quot; ? </li>
-  <li>Is "All Rules" clear enough? Or do we need "List of All Rules"? Con: "List of All Supplemental Guidance" is really long.</li>
-  <li>Since we have a banner, do we not need &quot;Understanding&quot; and &quot;Test Rule&quot; in the h1? For the techniques, maybe we do because we want the number in there? Or maybe just nummber not &quot;Technique&quot;? or maybe it's at the end of the heading?</li>
-  <li>Instead of "Supplemental Guidance" shall the banner and nav be "Additional Guidance" or something else? </li>
-</ul>
-<p><strong>Straw proposal <em>pending</em> issues above:</strong></p>
-<div class="widetable">
-  <table border="1">
-    <tbody>
-      <tr>
-        <th scope="col" align="left" valign="top">docs</th>
-        <th scope="col" align="left">banner</th>
-        <th scope="col" align="left">nav</th>
-      </tr>
-      <tr>
-        <th scope="row" align="left" valign="top">ACT Rules</th>
-        <td valign="top">ACT Rules for WCAG 2</td>
-        <td valign="top">All Rules | About Rules | All WCAG 2 Guidance</td>
-      </tr>
-      <tr>
-        <th rowspan="3" scope="row" align="left" valign="top">Understanding</th>
-        <td valign="top">Understanding WCAG 2.0</td>
-        <td valign="top">All Understanding 2.0 | About Understanding | All WCAG 2 Guidance</td>
-      </tr>
-      <tr>
-        <td valign="top">Understanding WCAG 2.1</td>
-        <td valign="top">All Understanding 2.1 | About Understanding | All WCAG 2 Guidance</td>
-      </tr>
-      <tr>
-        <td valign="top">Understanding WCAG 2.2  Draft</td>
-        <td valign="top">All Understanding 2.2 | About Understanding | All WCAG 2 Guidance</td>
-      </tr>
-      <tr>
-        <th rowspan="3" scope="row" align="left" valign="top">Techniques</th>
-        <td valign="top">Techniques for WCAG 2.0</td>
-        <td valign="top">All Techniques for 2.0 | About Techniques | All WCAG 2 Guidance</td>
-      </tr>
-      <tr>
-        <td valign="top">Techniques for  WCAG 2.1<br></td>
-        <td valign="top">All Techniques for 2.1 | About Techniques | All WCAG 2 Guidance</td>
-      </tr>
-      <tr>
-        <td valign="top">Techniques for  WCAG 2.2  Draft</td>
-        <td valign="top">All Techniques for 2.2 | About Techniques | All WCAG 2 Guidance</td>
-      </tr>
-      <tr>
-        <th scope="row" align="left" valign="top">COGA +others</th>
-        <td valign="top">Supplemental Guidance to WCAG&nbsp;2</td>
-        <td valign="top">All Supplemental Guidance | About Supplemental Guidance | All WCAG 2 Guidance</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
-<hr>
-<h2 id="about-boxes">About Boxes in All Pages</h2>
-<p>Based on the parameters under User Experiences #ux, the following boxes are at the top of the &quot;All&quot; list pages and each individual page. They use the design component taht is used for summaries on WAI pages.</p>
-<p><strong>About Techniques</strong><br>
-  WCAG Techniques provide specific guidance on how to create accessible web content. They are primarily for developers, designers, and testers. Most techniques apply to a specific WCAG success criteria and technology (such as CSS).<br>
-  Techniques are  not required to meet the WCAG standard. They are &quot;informative&quot;, and not part of the WCAG standard. To learn more, see: Web Content Accessibility Guidesline (WCAG) Overview, All WCAG 2 Guidance, About Techniques.</p>
-<p><strong>About the Understanding WCAG Docuemnts</strong><br>
-  The Understanding WCAG documents are for  people who want to understand the guidelines and success criteria more thoroughly. They are &quot;informative&quot;, and not part of the WCAG standard. To learn more, see: Web Content Accessibility Guidesline (WCAG) Overview, All WCAG 2 Guidance, About Understanding WCAG.</p>
-<p><strong>About the [ ACT Rules for WCAG 2 | WCAG Test Rules]</strong><br>
-  [ ACT Rules for WCAG 2 | WCAG Test Rules] describe ways to test conformance to WCAG success criteria. They are &quot;informative&quot;, and not part of the WCAG standard. They are primarily for developers of evaluation tools and  test methodologies.<br>
-  Others may find more relevant guidance in Understand WCAG and WCAG Techniques. To learn more, see: Web Content Accessibility Guidesline (WCAG) Overview, All WCAG 2 Guidance, About [ ACT Rules for WCAG 2 | WCAG Test Rules].</p>
-<p><strong>About Supplemental Guidance to WCAG 2</strong><br>
-  Supplemental Guidance goes beyond the requirements of the WCAG standard. It is not required for conformance to WCAG. However, following this guidance will increase accessibility for people with cognitive and learning disabilities, and people with low vision. To learn more, see: About Supplemental Guidance.</p>
-<p><strong>ARIA APG</strong><br>
-  ...</p>
-<hr>
-<h2 id="about-pages">About Pages</h2>
-<ul>
-  <li>In summary or first paragraph, link to higher level All WCAG 2 Guidance</li>
-  <li>...</li>
-</ul>
-<hr>
-<h2 id="individual">Individual Pages</h2>
-<ul>
-  <li>Include Page Content box, like on WAI pages.</li>
-</ul>
-<hr>
-<h2 id="sidebars">Sidebars</h2>
-<p>Design note: The side bar is at the end of the reading order for screen readers, small viewports, high zoom, and large text. Therefore, important information that is needed up front should not be only in the sidebar.</p>
-<p style="background:#FFC">@@ content for each to-be-defined</p>
-<hr>
-<h2 id="footers">Footers</h2>
-<h3>ACT Rules:</h3>
-<p><strong>Date:</strong> This  Rule was  updated 00 Month 2021. First published Month 2021.</p>
-<p><strong>Authors:</strong> Name One, Name Two, Name Three, Name Four, Name Five. <strong>Contributors:</strong> Name Six and <a href="https://www.w3.org/community/act-r/participants">ACT Rules CG participants</a>.</p>
-<p>This Rule was developed by the <a href="https://www.w3.org/community/act-r/">ACT Rules Community Group (CG)</a> as part of the <a href="WAI-Tools">WAI-Tools project</a>, co-funded by the European Commission. The user interface was developed by Wilco Fiers and Hidde de Vries as part of the <a href="https://www.w3.org/WAI/about/projects/wai-coop/">WAI-CooP project</a>, co-funded by the European Commission.</p>
-<h3>WCAG Techniques and Understanding:</h3>
-<p><strong>Date:</strong> Updated 00 Month 2021. First published Month 2021.</p>
-<p><strong>Developed by <a href="https://www.w3.org/groups/wg/ag/participants">Accessibility Guidelines Working Group (AG WG) Participants</a></strong> (Co-Chairs: Alastair Campbell, Charles Adams, Rachael Bradley Montgomery. W3C Staff Contact: Michael Cooper).</p>
-<p>The content was developed as part of the <a href="https://www.w3.org/WAI/about/projects/#us">WAI-Core projects</a> funded by U.S. Federal funds. The user interface was developed by Hidde de Vries with contributions from Shadi Abou-Zahra and Shawn Lawton Henry, as part of the <a href="https://www.w3.org/WAI/about/projects/wai-guide/">WAI-Guide project</a>, co-funded by the European Commission.</p>
-<h3>Supplemental Guidance:</h3>
-...
-<h3>ARIA APG:</h3>
-<p>...</p>
-<h3>Listings (Eval Tools, Authoring Tools, Courses, Policies):</h3>
-<p><em>below is incomplete draft</em></p>
-@@
-<p><strong>Date:</strong> @@ Information on specific evaluation tools is updated frequently, as we receive it. In the "Detailed Information" for each tool, there is an "Information updated:" date. This user interface was updated in March 2016. The list was first published in March 2006.</p>
-<p><strong>Editors:</strong> @@name, @@name. <strong>Contributors:</strong> @@name, @@name, and <a href="https://www.w3.org/groups/wg/@@wg/participants">participants of the @@WG</a>.</p>
-<p>Developed by the @@ Working Group (<a href="http://www.w3.org/WAI/@@/">@@WG</a>). Developed as part of the <a href="https://www.w3.org/WAI/@@/">WAI-@@ project</a>, @@co-funded by the European Commission.</p>
-@@
-<h3>Standard Template (for reference):</h3>
-<p><strong>Date:</strong> Updated @@ Month 2021. First published Month 20@@. <a href="@@">Changelog</a>.</p>
-<p><strong>Editors:</strong> @@name, @@name. <strong>Contributors:</strong> @@name, @@name, and <a href="https://www.w3.org/groups/wg/@@wg/participants">participants of the @@WG</a>. <a href="">Acknowledgements</a> lists contributors and credits.</p>
-<p>Developed by the @@ Working Group (<a href="http://www.w3.org/WAI/@@/">@@WG</a>). Developed as part of the <a href="https://www.w3.org/WAI/@@/">WAI-@@ project</a>, @@co-funded by the European Commission.</p>
-<hr>
-<h2>Archived Info</h2>
-<h3 id="summaries">Summaries</h3>
-<p><strong><em>straw proposal:</em></strong></p>
-<p>Summaries are short, high-level descriptions of a page or set of pages.</p>
-<h4>Summary on “All” page</h4>
-<p>User questions to answer:</p>
-<ul>
-  <li>What is this set of documents?</li>
-  <li>Where do I find out more about this type of document?</li>
-  <li>Where do I find out more about all types of documents?</li>
-</ul>
-<h4>Summary on individual pages</h4>
-<p>User questions to answer:</p>
-<ul>
-  <li>What type of document am I looking at?</li>
-  <li>How does it relate to WCAG?</li>
-  <li>Is it required? (?)
-</ul>
+The following flows are examples of what some people may currently experience when interacting with WCAG Supporting Documents. They are grouped by the experience level of each set of users: [expert](#expert), [medium](#medium) and [beginner](#new).
+
+(This complements the [requirements analysis](https://github.com/w3c/wai-wcag-supporting-documents-redesign/wiki/Requirements-analysis))
+
+<a name="expert"></a>
+## 1. Expert-level knowledge of WCAG
+
+### 1.1 Use cases
+
+* _As a_ senior developer, _I want to_ help entry-level team members understand how we comply with WCAG
+* _As an_ accessibility auditor, _I want to_ verify that I have correctly determined the evaluation result for a given success criterion
+* _As an_ accessibility trainer/consultant, _I want to_ send resources about accessibility conformance problems to my client's product teams
+* _As an_ editor of ACT rules, _I want to_ find out how exactly a success criterion applies
+
+
+### 1.2 Scenarios 
+
+#### Sarah
+
+* **Role**: senior developer and accessibility advocate. She coaches entry-level and mid-level developers, influences larger architectural decisions and hosts internal workshops about coding for accessibility.
+* **Accessibility experience level**: expert
+
+Sarah's team built a date picker that will be audited for WCAG 2.1 conformance. At the team meeting, there were some worries about whether the date picker would pass the audit. She knows there is a sufficient technique that shows how they have done it, she wants to look up that technique. She has QuickRef bookmarked. In the QuickRef, she filters for Sufficient Techniques and selects “Controls”. She finds “1.3.1 Info and Relationships”. There is a lot of content, even Flash techniques. She returns to the filters and turns off Flash. She finds the Technique she wants ([Technique H44](https://www.w3.org/WAI/WCAG21/Techniques/html/H44.html)). She is very comfortable with it. Now she wants to send it to her colleague, but… 
+
+Sarah's reactions when she looks at this Technique:
+
+- This page does not make it very clear what it page belongs to. I know this is what they call a “WCAG supporting document”, but it doesn't say it is part of the standard. Will this make enough sense to my colleague?
+- I know these techniques are not required, but it does not indicate that on this page. 
+- From the URL I can see it is technique “H44”, but that does not appear in the `h1` for this page, that's odd.
+- Let's see, which parts of this page should my colleague read? It starts with “Important Information about Techniques” -- I'll tell him to skip that section.
+
+<!-- 
+#### How to improve
+
+In an ideal flow, Sarah would find: 
+
+* Clear context: it is obvious that this resource belongs to WCAG, a standard from WAI, that there are other techniques and other supporting documents. 
+* Clarity on requiredness, consistently available across different Understanding and Techniques pages
+* Section with “Important Information about Techniques” exists at the bottom or on a separate page. 
+-->
+
+
+
+*** 
+
+<a name="medium"></a>
+
+## 2. Medium-level knowledge of WCAG
+
+### 2.1 Use cases
+
+* _As a_ QA engineer, _I want to_ verify if what I suspect is a problem is indeed a problem according to WCAG
+* _As a_ developer, _I want to_ make sure that the way I've implemented this criterion is sufficiently accessible according to WCAG
+* _As a_ corporate trainer / university instructor, _I want_ my students to understand WCAG supporting materials
+
+### 2.2 Scenarios
+
+#### Alita
+
+* **Role**: QA engineer. When developers have finished building a new feature, she verifies it if works as it should and files bugs when it does.
+* **Accessibility experience level**: mid-level: she worked on projects that required it, and has some experience testing for it
+
+The team is due to ship the new internal hour reporting tool in two months. The first iteration is almost done. Alita, QA engineer, has a peak into the newly built account management page. When she tries it out with keyboard, she finds that half of the controls are not in the keyboard order. Surely, there must be a WCAG problem here. She uses a search engine to find a clear explanation of the issue. Via a blog post, she ends up on [Understanding Success Criterion 2.4.7: Focus Visible](https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html). From there, she sees [F78: Failure of Success Criterion 2.4.7 due to styling element outlines and borders in a way that removes or renders non-visible the visual focus indicator](https://www.w3.org/WAI/WCAG21/Techniques/failures/F78).
+
+Alita's response when she looks at this Failure Technique:
+
+- Hm, this page seems to describe what I am looking for. But I'm not sure how to apply this technique. There is a heading “Applicability”, but it does not explain how this technique should be applied _(editor's note: it explains which SCs it applies to, but this was not clear to Alita)_.
+- Ooh, cool! There is a “Test” section, I should probably include this in my test plan. I'm not sure if I understand the instructions, though. What does it mean to “set focus to all focusable elements”? Wasn't this about tabbing with the keyboard? Maybe I should go back to my search engine. 
+
+<!--
+#### How to improve
+
+- No context: it's not very clear what this page belongs to, or that it is part of the standard
+- Provide a clear link that explains what a Technique of the Failure type entails
+- Improve the content (_outside scope of this project_)
+-->
+
+#### Mei
+
+* **Role**: university instructor, teaches general web development and a course specifically about accessibility standards
+* **Accessibility experience level**: expert
+
+Mei has been a web development teacher for years and has always had a large accessibility component in her courses. She wants her students to use different heuristics, including [Easy Checks](https://www.w3.org/WAI/test-evaluate/preliminary/) and [Accessibility Principles](https://www.w3.org/WAI/fundamentals/accessibility-principles/), to audit for accessibility. She has them identify the Principle, the Guideline and Success Criterion for each issue, using [How To Meet WCAG (“QuickRef”)](https://www.w3.org/WAI/WCAG21/quickref/). 
+
+What Mei thinks when she uses QuickRef and the Techniques and Understanding documents it links out to: 
+
+* QuickRef does not explain what Success Criteria (SCs) are, this confuses my students. Will they understand how SCs fit into WCAG and checking for accessibility?
+* When my students land on an Understanding or Techniques pages from QuickRef, that page does not really explain what SCs are either.
+
+*** 
+<a name="new"></a>
+## 3. New to WCAG
+
+### 3.1 Use cases
+
+* _As a_ developer, _I want to_ find out how to write accessible code
+* _As a_ designer, _I want to_ find out how to consider accessibility when I design products
+* _As a_ quality assurance engineer, _I want to_ make sure I test products for accessibility problems
+* _As a_ content designer, _I want to_ find out what to take into account if I want my content to be accessible
+
+### 3.2 Scenarios
+
+#### Antonio
+
+* **Role**: UI designer. He designs user interfaces and design systems.
+* **Accessibility experience level**: new to accessibility
+
+Antonio is working on an early redesign for a new project for a large bank. The requirements say the redesign has to meet accessibility standards, and his supervisor told him to be aware of color contrast. He is new to accessibility. He goes to his search engine and types “color contrast rules”. The first result is [Understanding 1.4.3](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html). 
+
+Antonio's reaction as he looks at the Understanding document:
+
+* What am I looking at? Is this a standard? What does 1.4.3 stand for? What's “SC”? I feel left out.
+* OK, the info in the gray box (success criterion text) is what I was looking for. It's a little complex, I'm not sure how to apply this to my work.
+* The “Intent of this Success Criterion” section is a very long text with scientific references and formulas. This is a turn off.
+* _(If he made it to the bottom of the page, without giving up)_ Ah these “Related Resources” look like they might be useful, but there are a lot of them. How do I know which to use? - Under “Techniques and Failures for Success Criterion 1.4.3 - Contrast (Minimum)”, it looks like this is helpful. There’s a lot to read through, and I guess I’ll take the time to since I think it will give me the information that I need…
+
+
+<!--
+#### How to improve
+
+In an ideal flow, Antonio would experience: 
+
+- Clear context: it is obvious that this resource belongs to WCAG, a standard from WAI, that there are other techniques and other supporting documents. 
+- Organised better: the page is organised with clear priorities. The most important things look most important, the less important things move to the bottom. 
+- There are links to (existing) explanations for what things are on this page, so that people who are new to WCAG can find out more.
+-->
+
+Note that other existing WAI resources would be better for this scenario (and probably for most novice use cases):
+
+- [Easy Checks, Contrast ratio ("color contrast") section](https://www.w3.org/WAI/test-evaluate/preliminary/#contrast)
+- [Tips for Getting Started Designing for Web Accessibility, Provide sufficient contrast between foreground and background](https://www.w3.org/WAI/tips/designing/#provide-sufficient-contrast-between-foreground-and-background)
+
+#### Emma 
+
+* **Role**: mid-level developer. She builds front-end components and this is her first project where accessibility is a strong requirement
+* **Accessibility experience level**: new to accessibility
+
+Emma works at a start-up that builds software for the education sector. A large new client requires accessibility standard compliance and the team is determined to get it right. Emma is tasked with building a widget that displays test results compared across three different groups. She remembers something about tables being inaccessible, but decides to use a search engine to verify. She finds [Technique H51: Using table markup to present tabular information](https://www.w3.org/WAI/WCAG21/Techniques/html/H51).
+
+Emma's first responses as she scrolls through the Techniques document:
+
+* The first section says “Important Information about Techniques”, so that's probably important, let me read it. I don't understand what this means. Also, it does not help with my table problem, maybe I need to look at different parts of this page. 
+* Under “Applicability” is says “Sufficient as a way to meet an unwritten technique”, what does sufficient mean here? And what is an unwritten technique? I'm confused.
+* (She scrolls through the page) Hey, it does look like they are recommending to use tables… there is a code example with tables.
+* Let's see what else is here. Interesting, under Resources there is some information about the relevant HTML elements. Not sure if still relevant, they are HTML 4.01 examples, but HTML 5 has been out for ages! 
+* So how should I correctly write a `table`? Under tests it says I should at least use `table`, `tr`, `th` and `td`.
+* Maybe I should read that description after all… It's just a bit long.
+
+*** 
+
+## Appendix
+
+### Where people can land on the WAI website
+
+* Understanding page (for WCAG 2.0, WCAG 2.1)
+* Technique page (for WCAG 2.0, WCAG 2.1)
+* WCAG TR document
+* Tutorial
+* Perspectives video 
+
+### Other user analyses
+
+* [WAI 2005 redesign personas](https://www.w3.org/WAI/redesign/personas)
+* [ARRM Role Definition document](https://www.w3.org/WAI/EO/wiki/Role_definition_document)
+* [Stakeholder Job Stories for Accessibility Guidelines | Silver Community Group](https://www.w3.org/community/silver/stakeholder-job-stories/)
