@@ -1,3 +1,5 @@
+<strong><em>Important note:</em> This page has old draft ideas. Some we are not implementing. We are in the process of documenting updated proposals.</strong>
+
 * [User Experience](#ux)	
 * [Banner and Nav wording](#banner-nav)
 * [About Boxes in All Pages](#about-boxes)
