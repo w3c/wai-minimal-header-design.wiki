@@ -146,8 +146,9 @@
   </table>
 </div>
 <hr>
-<h2 id="about-boxes">About Boxes in All Pages</h2>
-<p>Based on the parameters under User Experiences #ux, the following boxes are at the top of the &quot;All&quot; list pages and each individual page. They use the design component taht is used for summaries on WAI pages.</p>
+<h2 id="about-boxes">About Boxes</h2>
+<h3>“All” Pages</h3>
+<p>Based on the parameters under User Experiences #ux, the following boxes are at the top of the &quot;All&quot; list pages. They use the design component that is used for summaries on WAI pages.</p>
 <p><strong>About Techniques</strong><br>
   WCAG Techniques provide specific guidance on how to create accessible web content. They are primarily for developers, designers, and testers. Most techniques apply to a specific WCAG success criteria and technology (such as CSS).<br>
   Techniques are  not required to meet the WCAG standard. They are &quot;informative&quot;, and not part of the WCAG standard. To learn more, see: Web Content Accessibility Guidesline (WCAG) Overview, All WCAG 2 Guidance, About Techniques.</p>
@@ -160,6 +161,8 @@
   Supplemental Guidance goes beyond the requirements of the WCAG standard. It is not required for conformance to WCAG. However, following this guidance will increase accessibility for people with cognitive and learning disabilities, and people with low vision. To learn more, see: About Supplemental Guidance.</p>
 <p><strong>ARIA APG</strong><br>
   ...</p>
+<h3>Individual Pages</h3>
+<p>On individual pages, these boxes contain the most important “meta” information about the page. Note: some documents have technical limitations due to which we can not get all important meta data, eg type of technique on technique pages.</p>
 <hr>
 <h2 id="about-pages">About Pages</h2>
 <ul>
