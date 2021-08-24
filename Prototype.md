@@ -28,8 +28,7 @@ Below is a list of changes, organised by how we think it can help users, from a 
 
 * Separated information between essential and non essential, moved non essential to sidebar
 * Main content now only offers the sections most important to people who need to apply this guidance: Description, Examples, Tests
-* Moved “Important Information about Techniques” section to bottom (Flesch–Kincaid score 19, 'very difficult to read, best understood by university graduates'). If the gist of this is “this is just one way, not _the_ way”, we might be able to state that differently ('not required' helps? The 'About Techniques' page could too?)
-* Added tooltips to explain “WCAG jargon” (like 'normative', 'Technique') to people new to it, while avoiding overexplaining to people who are already in the know. Hovering/clicking would open 1 sentence explanation.
+* Removed “Important Information about Techniques” section 
 
 ### I want this to be easy to apply
 
