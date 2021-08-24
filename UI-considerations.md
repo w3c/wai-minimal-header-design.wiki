@@ -107,40 +107,40 @@
         <th scope="col" align="left">nav</th>
       </tr>
       <tr>
-        <th scope="row" align="left" valign="top">ACT Rules</th>
-        <td valign="top">ACT Rules for WCAG 2</td>
-        <td valign="top">All Rules | About Rules | All WCAG 2 Guidance</td>
-      </tr>
-      <tr>
         <th rowspan="3" scope="row" align="left" valign="top">Understanding</th>
-        <td valign="top">Understanding WCAG 2.0</td>
-        <td valign="top">All Understanding 2.0 | About Understanding | All WCAG 2 Guidance</td>
+        <td valign="top">WCAG 2.0: Understanding documents</td>
+        <td valign="top">All Understanding documents | About Understanding documents | All WCAG 2 Guidance</td>
       </tr>
       <tr>
-        <td valign="top">Understanding WCAG 2.1</td>
-        <td valign="top">All Understanding 2.1 | About Understanding | All WCAG 2 Guidance</td>
+        <td valign="top">WCAG 2.1: Understanding documents</td>
+        <td valign="top">All Understanding documents | About Understanding documents | All WCAG 2 Guidance</td>
       </tr>
       <tr>
-        <td valign="top">Understanding WCAG 2.2  Draft</td>
-        <td valign="top">All Understanding 2.2 | About Understanding | All WCAG 2 Guidance</td>
+        <td valign="top">WCAG 2.2 Draft: Understanding documents</td>
+        <td valign="top">All Understanding documents | About Understanding documents | All WCAG 2 Guidance</td>
       </tr>
       <tr>
         <th rowspan="3" scope="row" align="left" valign="top">Techniques</th>
-        <td valign="top">Techniques for WCAG 2.0</td>
-        <td valign="top">All Techniques for 2.0 | About Techniques | All WCAG 2 Guidance</td>
+        <td valign="top">WCAG 2.0: Techniques</td>
+        <td valign="top">All Techniques | About Techniques | All WCAG 2 Guidance</td>
       </tr>
       <tr>
-        <td valign="top">Techniques for  WCAG 2.1<br></td>
-        <td valign="top">All Techniques for 2.1 | About Techniques | All WCAG 2 Guidance</td>
+        <td valign="top">WCAG 2.1: Techniques<br></td>
+        <td valign="top">All Techniques | About Techniques | All WCAG 2 Guidance</td>
       </tr>
       <tr>
-        <td valign="top">Techniques for  WCAG 2.2  Draft</td>
-        <td valign="top">All Techniques for 2.2 | About Techniques | All WCAG 2 Guidance</td>
+        <td valign="top">WCAG 2.2 Draft: Techniques</td>
+        <td valign="top">All Techniques | About Techniques | All WCAG 2 Guidance</td>
       </tr>
       <tr>
         <th scope="row" align="left" valign="top">COGA +others</th>
-        <td valign="top">Supplemental Guidance to WCAG&nbsp;2</td>
+        <td valign="top">WCAG&nbsp;2: Supplemental Guidance</td>
         <td valign="top">All Supplemental Guidance | About Supplemental Guidance | All WCAG 2 Guidance</td>
+      </tr>
+      <tr>
+        <th scope="row" align="left" valign="top">ACT Rules</th>
+        <td valign="top">WCAG 2: ACT Rules</td>
+        <td valign="top">All Rules | About Rules | All WCAG 2 Guidance</td>
       </tr>
     </tbody>
   </table>
