@@ -163,6 +163,19 @@
   ...</p>
 <h3>Individual Pages</h3>
 <p>On individual pages, these boxes contain the most important “meta” information about the page. Note: some documents have technical limitations due to which we can not get all important meta data, eg type of technique on technique pages.</p>
+
+#### Individual Technique pages
+
+Box lists which success criterion it relates to and how, plus any conditions.
+
+Examples:
+
+* when used with: “This Technique is **Sufficient** to meet 1.2: Time-based Media when used with G87: Providing closed captions.”
+* Advisory for: “This Technique is **Advisory** for 3.1: Readable.“
+* Sufficient for two: “This Technique is **Sufficient** to meet 1.1: Text Alternatives and **Sufficient** to meet 2.4: Navigable “
+* Failure of: “This Technique is a **Failure** of 1.1.1: Non Text Content.”
+
+
 <hr>
 <h2 id="about-pages">About Pages</h2>
 <ul>
