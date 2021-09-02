@@ -1,6 +1,7 @@
 <strong><em>Important note:</em> This page has old draft ideas. Some we are not implementing. We are in the process of documenting updated proposals.</strong>
 
 * [User Experience](#ux)	
+* [Headings](#headings)
 * [Banner and Nav wording](#banner-nav)
 * [About Boxes in All Pages](#about-boxes)
 * [About Pages](#about-pages)
@@ -8,6 +9,29 @@
 * [Sidebars](#sidebars)
 * [Footers](#footers)
 * Archived: [Summaries](#summaries)	
+
+
+*** 
+
+## Headings
+
+### Expand/collapse
+
+When users want to jump around headings and choose which specific sections they want to see, and we want the page to be less overwhelming, we use expand/collapse headings. We do this on:
+
+- Single Technique page
+- Single Understanding page
+- Single ACT 
+
+### No expand/collapse
+
+For some resources we think people will read the whole page rather than specific sections:
+
+- Single COGA design patterns
+
+### Others
+
+On About Techniques page, Change Log and Acknowledgments is in expand/collapse, because it is long content that not everyone always need.
 
 <hr>
 <h2 id="ux">User Experience</h2>
