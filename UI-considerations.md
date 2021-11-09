@@ -225,8 +225,11 @@ Examples:
 <p><strong>Date:</strong> Updated 00 Month 2021. First published Month 2021.</p>
 <p><strong>Developed by <a href="https://www.w3.org/groups/wg/ag/participants">Accessibility Guidelines Working Group (AG WG) Participants</a></strong> (Co-Chairs: Alastair Campbell, Charles Adams, Rachael Bradley Montgomery. W3C Staff Contact: Michael Cooper).</p>
 <p>The content was developed as part of the <a href="https://www.w3.org/WAI/about/projects/#us">WAI-Core projects</a> funded by U.S. Federal funds. The user interface was developed by Hidde de Vries with contributions from Shadi Abou-Zahra and Shawn Lawton Henry, as part of the <a href="https://www.w3.org/WAI/about/projects/wai-guide/">WAI-Guide project</a>, co-funded by the European Commission.</p>
+
 <h3>Supplemental Guidance:</h3>
-...
+<p><strong>Date:</strong> Updated November 2021. First published November 2021.</p>
+<p>The Design Guide content is automatically generated from the W3C note <a href="https://www.w3.org/TR/coga-usable/">Making Content Usable for People with Cognitive and Learning Disabilities</a>. The user interface was developed by Steve Lee and Hidde de Vries, as part of the <a href="https://www.w3.org/WAI/about/projects/wai-guide/">WAI-Guide project</a>, co-funded by the European Commission.</p>
+
 <h3>ARIA APG:</h3>
 <p>...</p>
 <h3>Listings (Eval Tools, Authoring Tools, Courses, Policies):</h3>
